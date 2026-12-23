@@ -1,0 +1,77 @@
+// ============================================================
+// KENYA COUNTIES — 47 counties with ISO codes (KE-01..KE-47)
+// ============================================================
+
+export const COUNTIES = [
+  { code: 'KE-01', name: 'Mombasa' },
+  { code: 'KE-02', name: 'Kwale' },
+  { code: 'KE-03', name: 'Kilifi' },
+  { code: 'KE-04', name: 'Tana River' },
+  { code: 'KE-05', name: 'Lamu' },
+  { code: 'KE-06', name: 'Taita Taveta' },
+  { code: 'KE-07', name: 'Garissa' },
+  { code: 'KE-08', name: 'Wajir' },
+  { code: 'KE-09', name: 'Mandera' },
+  { code: 'KE-10', name: 'Marsabit' },
+  { code: 'KE-11', name: 'Isiolo' },
+  { code: 'KE-12', name: 'Meru' },
+  { code: 'KE-13', name: 'Tharaka Nithi' },
+  { code: 'KE-14', name: 'Embu' },
+  { code: 'KE-15', name: 'Kitui' },
+  { code: 'KE-16', name: 'Machakos' },
+  { code: 'KE-17', name: 'Makueni' },
+  { code: 'KE-18', name: 'Nyandarua' },
+  { code: 'KE-19', name: 'Nyeri' },
+  { code: 'KE-20', name: 'Kirinyaga' },
+  { code: 'KE-21', name: "Murang'a" },
+  { code: 'KE-22', name: 'Kiambu' },
+  { code: 'KE-23', name: 'Turkana' },
+  { code: 'KE-24', name: 'West Pokot' },
+  { code: 'KE-25', name: 'Samburu' },
+  { code: 'KE-26', name: 'Trans Nzoia' },
+  { code: 'KE-27', name: 'Uasin Gishu' },
+  { code: 'KE-28', name: 'Elgeyo Marakwet' },
+  { code: 'KE-29', name: 'Nandi' },
+  { code: 'KE-30', name: 'Baringo' },
+  { code: 'KE-31', name: 'Laikipia' },
+  { code: 'KE-32', name: 'Nakuru' },
+  { code: 'KE-33', name: 'Narok' },
+  { code: 'KE-34', name: 'Kajiado' },
+  { code: 'KE-35', name: 'Kericho' },
+  { code: 'KE-36', name: 'Bomet' },
+  { code: 'KE-37', name: 'Kakamega' },
+  { code: 'KE-38', name: 'Vihiga' },
+  { code: 'KE-39', name: 'Bungoma' },
+  { code: 'KE-40', name: 'Busia' },
+  { code: 'KE-41', name: 'Siaya' },
+  { code: 'KE-42', name: 'Kisumu' },
+  { code: 'KE-43', name: 'Homa Bay' },
+  { code: 'KE-44', name: 'Migori' },
+  { code: 'KE-45', name: 'Kisii' },
+  { code: 'KE-46', name: 'Nyamira' },
+  { code: 'KE-47', name: 'Nairobi' },
+];
+
+export const COUNTY_NAMES = COUNTIES.map(c => c.name);
+
+export const RISK_TIER_COLORS = {
+  critical: '#dc2626',
+  high:     '#f59e0b',
+  medium:   '#3b82f6',
+  low:      '#10b981',
+};
+
+export const INCIDENT_TYPES = [
+  { value: 'physical_assault', label: 'Physical Assault' },
+  { value: 'intimidation', label: 'Intimidation' },
+  { value: 'property_damage', label: 'Property Damage' },
+  { value: 'displacement', label: 'Displacement' },
+  { value: 'hate_speech', label: 'Hate Speech' },
+  { value: 'police_brutality', label: 'Police Brutality' },
+  { value: 'goon_attack', label: 'Goon Attack' },
+  { value: 'electoral_fraud_related', label: 'Electoral Fraud Related' },
+  { value: 'sexual_violence', label: 'Sexual Violence' },
+  { value: 'kidnapping', label: 'Kidnapping' },
+  { value: 'murder', label: 'Murder' },
+  { value: 'other', label: 'Other' },
+];

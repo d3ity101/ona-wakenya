@@ -1,0 +1,246 @@
+/* ============================================================
+   HOME PAGE
+   Ported from index.html inline styles + styles.css
+   ============================================================ */
+
+/* ---------- Slideshow ---------- */
+.slideshow-banner {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 400px;
+  margin: 1.5rem 0 2rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+.slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+  display: flex;
+  align-items: center;
+  padding: 3rem;
+  color: white;
+}
+.slide.active { opacity: 1; z-index: 1; }
+.slide-overlay { position: absolute; inset: 0; }
+.slide-content { position: relative; z-index: 2; max-width: 600px; }
+.slide-badge {
+  display: inline-block;
+  padding: 0.3rem 1rem;
+  background: var(--accent);
+  color: var(--secondary);
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  margin-bottom: 1rem;
+}
+.slide-badge.pulse-badge { animation: pulse 2s infinite; }
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+.slide-content h2 { font-size: 2.5rem; font-weight: 900; margin-bottom: 0.5rem; }
+.slide-content p { font-size: 1.1rem; opacity: 0.9; margin-bottom: 1rem; }
+.slide-number {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 0.25rem 0.75rem;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  z-index: 3;
+}
+.dots {
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 0.5rem;
+  z-index: 3;
+}
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.dot.active { background: white; width: 30px; border-radius: 5px; }
+
+/* ---------- Hero ---------- */
+.hero {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  padding: 3rem 2rem;
+  border-radius: 20px;
+  margin: 1.5rem 0 2rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero h1 { font-size: 3rem; font-weight: 900; }
+.hero .tagline { font-size: 1.3rem; opacity: 0.95; }
+
+.trust-badges {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 1.5rem 0;
+}
+.trust-badge {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 0.5rem 1.5rem;
+  border-radius: 50px;
+  font-weight: 600;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cta-btn {
+  background: white;
+  color: var(--primary);
+  border: none;
+  padding: 1rem 3rem;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.cta-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* ---------- Quick links ---------- */
+.quick-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+.quick-link {
+  background: var(--glass-bg-strong);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  padding: 2rem;
+  border-radius: 16px;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+.quick-link:hover {
+  border-color: var(--primary);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px var(--shadow-color);
+}
+.quick-link .icon {
+  margin-bottom: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+}
+.quick-link h3 { font-size: 1.2rem; margin-bottom: 0.4rem; }
+.quick-link p { opacity: 0.7; font-size: 0.9rem; }
+.quick-link .new-badge {
+  display: inline-block;
+  margin-top: 0.3rem;
+  padding: 0.2rem 0.8rem;
+  background: var(--live-red);
+  color: white;
+  border-radius: 50px;
+  font-size: 0.6rem;
+  font-weight: 700;
+}
+
+/* ---------- Features ---------- */
+.features {
+  padding: 3rem 0;
+  text-align: center;
+}
+.features h2 { font-size: 2rem; font-weight: 900; margin-bottom: 1rem; }
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.feature-card {
+  background: var(--glass-bg-strong);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  padding: 2rem;
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+.feature-card:hover { transform: translateY(-5px); }
+.feature-card .feature-icon {
+  margin-bottom: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+}
+.feature-card h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
+.feature-card p { opacity: 0.75; font-size: 0.9rem; }
+
+/* ---------- Trending ---------- */
+.gryl3d-section { padding: 3rem 0; }
+.gryl3d-section h2 { font-size: 2rem; font-weight: 900; text-align: center; }
+.gryl3d-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+.topic-card {
+  background: var(--glass-bg-strong);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  padding: 1.5rem;
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+.topic-card:hover { transform: translateY(-4px); }
+.topic-card h3 { font-size: 1.2rem; color: var(--primary); margin-bottom: 0.5rem; }
+.topic-card p { opacity: 0.8; margin-bottom: 1rem; }
+.topic-meta {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-size: 0.85rem;
+  opacity: 0.7;
+  margin-bottom: 1rem;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .hero h1 { font-size: 2.2rem; }
+  .hero .tagline { font-size: 1rem; }
+  .trust-badges { gap: 0.5rem; }
+  .trust-badge { font-size: 0.8rem; padding: 0.3rem 1rem; }
+  .slide-content h2 { font-size: 1.6rem; }
+  .slide-content p { font-size: 0.95rem; }
+  .slideshow-banner { height: 360px; }
+  .slide { padding: 2rem 1.5rem; }
+}

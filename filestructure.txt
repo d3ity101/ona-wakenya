@@ -1,0 +1,139 @@
+ona-wakenya/
+├── .env.local                          # gitignored — Supabase URL + publishable key
+├── .env.example                        # committed — placeholder values
+├── .gitignore
+├── index.html                          # Vite entry (root)
+├── package.json
+├── vite.config.js
+├── README.md
+│
+├── public/                             # served verbatim by Vite
+│   ├── images/
+│   │   ├── logo.png
+│   │   ├── icon-192.png
+│   │   ├── icon-512.png
+│   │   ├── bg1.jpg
+│   │   ├── bg2.jpg
+│   │   ├── favicon.ico
+│   │   ├── home.png
+│   │   ├── community.png
+│   │   ├── reels.png
+│   │   ├── profile.png
+│   │   ├── no-internet.svg
+│   │   ├── candidates/                 # all 50+ candidate photos (unchanged)
+│   │   │   ├── ruto.jpg
+│   │   │   ├── kalonzo.jpg
+│   │   │   └── ...
+│   │   └── admin/
+│   │       ├── logo-admin.png
+│   │       └── favicon-admin.png
+│   ├── data/
+│   │   └── candidates.json             # extracted (74 candidates) — seed/fallback
+│   ├── apps/
+│   │   └── ona-wakenya.apk
+│   ├── manifest.json                   # optional — vite-plugin-pwa generates this
+│   └── offline.html                    # optional — fallback for non-SPA routes
+│
+├── src/
+│   ├── main.jsx                        # React root
+│   ├── App.jsx                         # <BrowserRouter> + providers + routes
+│   │
+│   ├── lib/                            # framework-agnostic helpers
+│   │   ├── supabase.js                 # createClient + getAnonymousId + getDeviceHash
+│   │   ├── offlineQueue.js             # localStorage queue + sync (ported from offline-sync.js)
+│   │   ├── icons.jsx                   # the ProIcons map as React components
+│   │   ├── format.js                   # timeAgo, fmtNum, fmtDate, esc
+│   │   └── constants.js                # seats, counties, parties, severities
+│   │
+│   ├── hooks/
+│   │   ├── useAuth.jsx                 # AuthProvider + useAuth (session, user, role, signOut)
+│   │   ├── useTheme.jsx                # ThemeProvider + useTheme (dark mode toggle)
+│   │   ├── useOffline.jsx              # OfflineProvider + useOffline (online status, queue)
+│   │   ├── useCandidates.js            # JSON seed + Supabase merge
+│   │   ├── usePolls.js                 # polls + votes + realtime
+│   │   ├── useAlerts.js                # security alerts + realtime
+│   │   ├── useRallies.js               # rallies + RSVP
+│   │   ├── useReports.js               # community reports + truth/fiction voting
+│   │   ├── useRealtime.js              # generic Supabase channel hook
+│   │   └── useToast.js                 # toast state (or use a lib like sonner)
+│   │
+│   ├── components/
+│   │   ├── shell/
+│   │   │   ├── AppShell.jsx            # sidebar + mobile nav + header + <Outlet />
+│   │   │   ├── Sidebar.jsx             # desktop sidebar
+│   │   │   ├── MobileNav.jsx           # bottom mobile nav
+│   │   │   ├── Header.jsx              # top bar (desktop)
+│   │   │   ├── AuthControl.jsx         # sticky top-right pill + popover
+│   │   │   ├── OfflineIndicator.jsx    # top-right online/offline chip
+│   │   │   └── DarkModeToggle.jsx
+│   │   ├── ui/
+│   │   │   ├── Spinner.jsx
+│   │   │   ├── Toast.jsx
+│   │   │   ├── Modal.jsx
+│   │   │   ├── Badge.jsx
+│   │   │   ├── Button.jsx
+│   │   │   ├── Card.jsx
+│   │   │   ├── EmptyState.jsx
+│   │   │   └── ProIcon.jsx
+│   │   ├── candidates/
+│   │   │   ├── CandidateCard.jsx
+│   │   │   ├── CandidateModal.jsx
+│   │   │   ├── CandidateFilters.jsx
+│   │   │   └── ComparePanel.jsx
+│   │   ├── polls/
+│   │   │   ├── PollCard.jsx
+│   │   │   └── VoteButton.jsx
+│   │   ├── alerts/
+│   │   │   ├── AlertCard.jsx
+│   │   │   └── AlertForm.jsx
+│   │   ├── rallies/
+│   │   │   ├── RallyCard.jsx
+│   │   │   └── RallyFilters.jsx
+│   │   ├── community/
+│   │   │   ├── ReportCard.jsx
+│   │   │   └── ReportForm.jsx
+│   │   ├── election/
+│   │   │   ├── Leaderboard.jsx
+│   │   │   ├── TurnoutCard.jsx
+│   │   │   └── LiveFeed.jsx
+│   │   └── admin/
+│   │       ├── ReportsTable.jsx
+│   │       ├── AlertsTable.jsx
+│   │       └── CandidatesEditor.jsx
+│   │
+│   ├── pages/
+│   │   ├── Home.jsx                    # hero, slideshow, quick links, trending
+│   │   ├── Polls.jsx
+│   │   ├── Candidates.jsx
+│   │   ├── Rallies.jsx
+│   │   ├── SecurityAlerts.jsx
+│   │   ├── ElectionHQ.jsx
+│   │   ├── Community.jsx
+│   │   ├── Profile.jsx
+│   │   ├── Login.jsx
+│   │   ├── Signup.jsx
+│   │   ├── Admin.jsx
+│   │   └── Moderator.jsx
+│   │
+│   ├── styles/
+│   │   ├── tokens.css                  # :root + dark-mode CSS variables
+│   │   ├── base.css                    # body, backgrounds, typography
+│   │   ├── shell.css                   # sidebar, mobile nav, header, auth control
+│   │   ├── cards.css                   # glass card variants, buttons
+│   │   ├── animations.css              # keyframes + utility classes
+│   │   ├── auth.css                    # login/signup forms
+│   │   ├── candidates.css
+│   │   ├── polls.css
+│   │   ├── election.css
+│   │   ├── alerts.css
+│   │   ├── rallies.css
+│   │   ├── community.css
+│   │   ├── profile.css
+│   │   └── admin.css
+│   │
+│   └── assets/                         # only bundled assets (fonts, small SVG)
+│       └── fonts/
+│           └── inter.woff2
+│
+└── scripts/
+    └── (optional) extract-candidates.mjs

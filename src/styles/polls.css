@@ -1,0 +1,892 @@
+/* ============================================================
+   CANDIDATES PAGE — glass cards, compare modal
+   ============================================================ */
+
+.candidates-hero {
+  padding: 3rem 2rem;
+  border-radius: 20px;
+  text-align: center;
+  margin-bottom: 2rem;
+  background: var(--glass-bg-strong);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+.candidates-hero h1 { font-size: 2.8rem; font-weight: 900; }
+.candidates-hero p { font-size: 1.1rem; opacity: 0.85; }
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 1rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.status-badge .pro-icon { width: 16px; height: 16px; }
+
+.filter-bar {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+  padding: 1rem;
+  border-radius: 16px;
+  background: var(--glass-bg-strong);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+.filter-bar select,
+.filter-bar input {
+  padding: 0.75rem 1.5rem;
+  border: 2px solid var(--glass-border);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.10);
+  color: var(--text-color);
+  font-size: 1rem;
+  flex: 1;
+  min-width: 150px;
+}
+body.dark-mode .filter-bar select,
+body.dark-mode .filter-bar input { background: rgba(17, 24, 39, 0.55); }
+.filter-bar select:focus,
+.filter-bar input:focus { border-color: var(--primary); outline: none; }
+
+.filter-bar select {
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2'><path d='M6 9l6 6 6-6'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 16px;
+  padding-right: 36px;
+}
+.filter-bar input.search {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2'><circle cx='11' cy='11' r='7'/><path d='M21 21l-4.3-4.3'/></svg>");
+  background-repeat: no-repeat;
+  background-position: left 12px center;
+  background-size: 16px;
+  padding-left: 36px;
+}
+
+.compare-toggle {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.compare-toggle:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(37, 99, 235, 0.4);
+}
+
+/* ---------- Candidate grid ---------- */
+.candidates-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 1.5rem;
+}
+
+/* ---------- Glass candidate card ---------- */
+.candidate-card {
+  background: var(--glass-bg-strong);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  border: 1px solid var(--glass-border);
+  border-radius: 18px;
+  padding: 1.5rem;
+  box-shadow: var(--glass-shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  animation: fadeInUp 0.5s ease;
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.candidate-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 44px rgba(0, 0, 0, 0.28);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+.candidate-card.selected {
+  border: 2px solid var(--primary);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.35), 0 12px 40px rgba(37, 99, 235, 0.25);
+}
+
+/* Card header row: avatar + meta */
+.candidate-card-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+.candidate-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: 800;
+  color: white;
+  flex-shrink: 0;
+  overflow: hidden;
+  border: 3px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+}
+.candidate-avatar img { width: 100%; height: 100%; object-fit: cover; }
+
+.candidate-meta {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+.candidate-meta h3 {
+  font-size: 1.2rem;
+  font-weight: 800;
+  margin: 0;
+  line-height: 1.2;
+}
+.party-pill {
+  display: inline-block;
+  align-self: flex-start;
+  background: rgba(37, 99, 235, 0.15);
+  color: var(--primary);
+  padding: 0.2rem 0.75rem;
+  border-radius: 50px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+body.dark-mode .party-pill {
+  background: rgba(96, 165, 250, 0.2);
+}
+.candidate-seat {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.82rem;
+  opacity: 0.75;
+  font-weight: 600;
+}
+.candidate-slogan {
+  font-size: 0.78rem;
+  color: var(--primary);
+  font-style: italic;
+  font-weight: 600;
+}
+
+.source-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.18rem 0.55rem;
+  border-radius: 50px;
+  font-size: 0.62rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  align-self: flex-start;
+  margin-top: 0.25rem;
+}
+.source-badge.provisional { background: var(--accent); color: var(--secondary); }
+.source-badge.cleared     { background: var(--success); color: white; }
+.source-badge.speculative { background: var(--live-red); color: white; }
+
+/* Popularity bar */
+.popularity {
+  margin: 0;
+  padding-top: 0.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+body.dark-mode .popularity {
+  border-top-color: rgba(255, 255, 255, 0.06);
+}
+.popularity-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  font-weight: 600;
+  opacity: 0.85;
+  margin-bottom: 0.4rem;
+}
+.popularity-bar {
+  height: 6px;
+  background: rgba(0, 0, 0, 0.12);
+  border-radius: 10px;
+  overflow: hidden;
+}
+body.dark-mode .popularity-bar { background: rgba(255, 255, 255, 0.12); }
+.popularity-fill {
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.8s ease;
+}
+
+/* Scorecard strip */
+.scorecard-strip {
+  margin: 0;
+  padding: 0.55rem 0.7rem;
+  background: rgba(0, 0, 0, 0.10);
+  border-radius: 10px;
+  font-size: 0.72rem;
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+body.dark-mode .scorecard-strip { background: rgba(255, 255, 255, 0.08); }
+.scorecard-strip .pro     { color: var(--success); font-weight: 700; }
+.scorecard-strip .con     { color: var(--accent); font-weight: 700; }
+.scorecard-strip .scandal { color: var(--live-red); font-weight: 700; }
+.scorecard-strip .rating {
+  margin-left: auto;
+  font-weight: 800;
+  font-size: 0.78rem;
+}
+
+/* Actions row at bottom */
+.candidate-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: auto;
+  padding-top: 0.5rem;
+  flex-wrap: wrap;
+  justify-content: stretch;
+}
+.candidate-actions button {
+  flex: 1 1 auto;
+  padding: 0.6rem 0.9rem;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-width: 0;
+}
+.candidate-actions .btn-compare {
+  border: 1px solid var(--primary);
+  background: var(--primary);
+  color: white;
+}
+.candidate-actions .btn-compare:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(37, 99, 235, 0.4);
+}
+.candidate-actions .btn-share {
+  border: 1px solid var(--glass-border);
+  background: rgba(255, 255, 255, 0.10);
+  color: var(--text-color);
+}
+.candidate-actions .btn-share:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+.candidate-actions .btn-close {
+  border: 1px solid var(--glass-border);
+  background: transparent;
+  color: var(--text-color);
+}
+.candidate-actions .btn-close:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* ---------- Candidate modal ---------- */
+.candidate-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  animation: fadeIn 0.3s ease;
+}
+.candidate-modal {
+  background: var(--glass-bg-strong);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  backdrop-filter: blur(20px) saturate(140%);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+  max-width: 800px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 2rem;
+  position: relative;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  animation: scaleIn 0.3s ease;
+}
+.candidate-modal .modal-close {
+  position: sticky;
+  top: 0;
+  float: right;
+  background: var(--live-red);
+  color: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  cursor: pointer;
+  z-index: 10;
+  transition: transform 0.2s ease;
+}
+.candidate-modal .modal-close:hover { transform: scale(1.08); }
+
+.modal-head { text-align: center; margin-bottom: 1.5rem; }
+.modal-head .candidate-avatar {
+  width: 120px;
+  height: 120px;
+  font-size: 3rem;
+  margin: 0 auto 1rem;
+  border: 4px solid var(--primary);
+}
+.modal-head h2 { font-size: 2rem; color: var(--primary); font-weight: 900; }
+.modal-pills {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 0.3rem;
+}
+.modal-pills span {
+  background: rgba(255, 255, 255, 0.14);
+  padding: 0.3rem 1rem;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+body.dark-mode .modal-pills span { background: rgba(17, 24, 39, 0.45); }
+.modal-slogan {
+  color: var(--primary);
+  font-style: italic;
+  margin-top: 0.4rem;
+  font-weight: 600;
+}
+.modal-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.modal-stat {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid var(--glass-border);
+  padding: 1rem;
+  border-radius: 12px;
+  text-align: center;
+}
+body.dark-mode .modal-stat { background: rgba(17, 24, 39, 0.45); }
+.modal-stat .value { font-size: 2rem; font-weight: 900; color: var(--primary); }
+.modal-stat .label { opacity: 0.7; font-size: 0.78rem; font-weight: 600; }
+
+.scorecard-section { margin: 1.5rem 0; }
+.scorecard-section h4 { font-weight: 800; margin-bottom: 1rem; font-size: 1.05rem; }
+.scorecard-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.scorecard-col {
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid var(--glass-border);
+}
+.scorecard-col.pros { background: rgba(16, 185, 129, 0.14); border-left: 4px solid var(--success); }
+.scorecard-col.cons { background: rgba(251, 191, 36, 0.14); border-left: 4px solid var(--accent); }
+.scorecard-col h5 { font-weight: 800; margin-bottom: 0.5rem; font-size: 0.9rem; }
+.scorecard-col.pros h5 { color: var(--success); }
+.scorecard-col.cons h5 { color: var(--accent); }
+.scorecard-col ul { list-style: none; padding: 0; margin: 0; }
+.scorecard-col li {
+  padding: 0.45rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.86rem;
+}
+.scorecard-col li:last-child { border-bottom: none; }
+body.dark-mode .scorecard-col li { border-bottom-color: rgba(255, 255, 255, 0.06); }
+.scorecard-col li .src {
+  display: block;
+  font-size: 0.68rem;
+  opacity: 0.55;
+  font-weight: 500;
+  margin-top: 0.15rem;
+}
+
+.scandals-section {
+  margin: 1.5rem 0;
+  background: rgba(220, 38, 38, 0.14);
+  padding: 1rem;
+  border-radius: 12px;
+  border-left: 4px solid var(--live-red);
+}
+.scandals-section h5 { color: var(--live-red); font-weight: 800; margin-bottom: 0.5rem; font-size: 0.9rem; }
+.scandal-item {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(220, 38, 38, 0.15);
+}
+.scandal-item:last-child { border-bottom: none; }
+.scandal-item .title { font-weight: 700; font-size: 0.9rem; }
+.scandal-item .desc { font-size: 0.82rem; opacity: 0.85; }
+.scandal-item .status {
+  font-size: 0.72rem;
+  color: var(--live-red);
+  font-weight: 700;
+  margin-top: 0.15rem;
+}
+
+.empty-candidates {
+  text-align: center;
+  padding: 3rem;
+  opacity: 0.7;
+}
+.empty-candidates .icon { font-size: 3rem; margin-bottom: 1rem; }
+
+/* ---------- Seat picker (long-press picker) ---------- */
+.seat-picker-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  z-index: 9998;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  animation: fadeIn 0.3s ease;
+}
+.seat-picker {
+  background: var(--glass-bg-strong);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  backdrop-filter: blur(20px) saturate(140%);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+  max-width: 900px;
+  width: 100%;
+  max-height: 88vh;
+  overflow-y: auto;
+  padding: 1.75rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  animation: scaleIn 0.3s ease;
+}
+.seat-picker h2 {
+  font-size: 1.4rem;
+  font-weight: 900;
+  margin-bottom: 0.25rem;
+}
+.seat-picker .subhead {
+  opacity: 0.7;
+  font-size: 0.88rem;
+  margin-bottom: 1.25rem;
+}
+.seat-picker-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 0.85rem;
+}
+.seat-picker-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.10);
+  border: 2px solid transparent;
+  border-radius: 12px;
+  padding: 1rem 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.45rem;
+}
+body.dark-mode .seat-picker-card { background: rgba(17, 24, 39, 0.45); }
+.seat-picker-card:hover {
+  background: rgba(255, 255, 255, 0.18);
+  transform: translateY(-2px);
+}
+.seat-picker-card.selected {
+  border-color: var(--primary);
+  background: rgba(37, 99, 235, 0.18);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+.seat-picker-card .candidate-avatar {
+  width: 56px;
+  height: 56px;
+  font-size: 1.4rem;
+}
+.seat-picker-card .name {
+  font-weight: 800;
+  font-size: 0.9rem;
+  line-height: 1.15;
+}
+.seat-picker-card .party {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--primary);
+  opacity: 0.9;
+}
+.seat-picker-card .pick-check {
+  position: absolute;
+  top: 0.4rem;
+  right: 0.5rem;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+.seat-picker-actions {
+  display: flex;
+  gap: 0.6rem;
+  justify-content: flex-end;
+  margin-top: 1.25rem;
+}
+.seat-picker-actions button {
+  padding: 0.6rem 1.25rem;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+.seat-picker-actions .btn-cancel {
+  background: transparent;
+  color: var(--text-color);
+  border-color: var(--glass-border);
+}
+.seat-picker-actions .btn-confirm {
+  background: var(--primary);
+  color: white;
+}
+.seat-picker-actions .btn-confirm:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.seat-picker-actions button:not(:disabled):hover { transform: translateY(-1px); }
+
+/* ============================================================
+   COMPARE MODAL — full detail comparison
+   ============================================================ */
+.compare-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.72);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  animation: fadeIn 0.25s ease;
+}
+
+.compare-modal {
+  background: var(--glass-bg-strong);
+  -webkit-backdrop-filter: blur(24px) saturate(150%);
+  backdrop-filter: blur(24px) saturate(150%);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+  max-width: 1200px;
+  width: 100%;
+  max-height: 92vh;
+  overflow-y: auto;
+  padding: 1.75rem;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+  animation: scaleIn 0.28s ease;
+}
+
+.compare-modal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--glass-border);
+}
+.compare-modal-head h2 {
+  font-size: 1.35rem;
+  font-weight: 900;
+  margin-bottom: 0.25rem;
+}
+.compare-modal-head .subhead {
+  opacity: 0.72;
+  font-size: 0.85rem;
+  margin: 0;
+}
+.compare-close {
+  background: var(--live-red);
+  color: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+.compare-close:hover { transform: scale(1.08); }
+
+.compare-modal-grid {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.compare-col {
+  position: relative;
+  background: rgba(255, 255, 255, 0.10);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  padding: 1.25rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+body.dark-mode .compare-col {
+  background: rgba(17, 24, 39, 0.55);
+}
+
+.compare-remove-btn {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--live-red);
+  color: white;
+  border: 2px solid var(--surface);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transition: transform 0.2s ease;
+  z-index: 2;
+}
+.compare-remove-btn:hover { transform: scale(1.12); }
+
+.compare-col-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.35rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--glass-border);
+}
+.compare-col-head .candidate-avatar {
+  width: 72px;
+  height: 72px;
+  font-size: 1.8rem;
+  margin-bottom: 0.35rem;
+  border: 3px solid rgba(255, 255, 255, 0.35);
+}
+.compare-col-head h3 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin: 0;
+  line-height: 1.15;
+}
+.compare-col-head .party-pill {
+  font-size: 0.65rem;
+  padding: 0.15rem 0.6rem;
+}
+.compare-col-head .candidate-seat {
+  font-size: 0.75rem;
+  opacity: 0.75;
+}
+.compare-col-head .candidate-slogan {
+  font-size: 0.72rem;
+  color: var(--primary);
+  font-style: italic;
+  font-weight: 600;
+}
+
+.compare-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+.compare-section-label {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.9;
+}
+
+.compare-popularity-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+.compare-popularity .popularity-bar {
+  height: 6px;
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+  overflow: hidden;
+}
+body.dark-mode .compare-popularity .popularity-bar {
+  background: rgba(255, 255, 255, 0.15);
+}
+.compare-popularity .popularity-fill {
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+.compare-stronghold {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.compare-stronghold span {
+  background: rgba(37, 99, 235, 0.14);
+  color: var(--primary);
+  padding: 0.2rem 0.6rem;
+  border-radius: 50px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+body.dark-mode .compare-stronghold span {
+  background: rgba(96, 165, 250, 0.18);
+}
+
+.compare-rating {
+  font-size: 1.5rem;
+  font-weight: 900;
+  text-align: center;
+  padding: 0.2rem 0;
+}
+
+.compare-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+.compare-list li {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 0.45rem 0.6rem;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  border-left: 3px solid transparent;
+}
+body.dark-mode .compare-list li {
+  background: rgba(255, 255, 255, 0.05);
+}
+.compare-list.pros li { border-left-color: var(--success); }
+.compare-list.cons li { border-left-color: var(--accent); }
+.compare-list.scandals li { border-left-color: var(--live-red); }
+.compare-list li strong {
+  font-weight: 800;
+  color: var(--primary);
+}
+.compare-list li .src {
+  display: block;
+  font-size: 0.65rem;
+  opacity: 0.55;
+  margin-top: 0.15rem;
+  font-weight: 500;
+}
+.compare-list li .status {
+  display: block;
+  font-size: 0.68rem;
+  color: var(--live-red);
+  font-weight: 700;
+  margin-top: 0.15rem;
+}
+
+.compare-empty {
+  font-size: 0.75rem;
+  opacity: 0.55;
+  font-style: italic;
+}
+
+.compare-modal-actions {
+  display: flex;
+  justify-content: center;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--glass-border);
+}
+.btn-close-compare {
+  background: var(--live-red);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.75rem;
+  border-radius: 10px;
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.btn-close-compare:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(220, 38, 38, 0.4);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .compare-modal { padding: 1.25rem; }
+  .compare-modal-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .candidates-hero h1 { font-size: 2rem; }
+  .filter-bar { flex-direction: column; }
+  .filter-bar select,
+  .filter-bar input { min-width: 100%; }
+  .candidates-grid { grid-template-columns: 1fr; }
+  .modal-stats,
+  .scorecard-cols { grid-template-columns: 1fr; }
+  .seat-picker-grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+}

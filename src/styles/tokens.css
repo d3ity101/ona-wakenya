@@ -1,0 +1,69 @@
+/* ============================================================
+   ONA WAKENYA — DESIGN TOKENS
+   Ported verbatim from styles.css :root + body.dark-mode
+   and onboarding-ui.css glass tokens.
+   ============================================================ */
+
+:root {
+  /* Core palette */
+  --primary: #2563eb;
+  --secondary: #1e293b;
+  --accent: #FFC72C;
+  --success: #10B981;
+  --live-red: #DC2626;
+
+  /* Surfaces */
+  --background: #F3F4F6;
+  --surface: #ffffff;
+  --text-color: #1e293b;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+
+  /* Sidebar pattern (data URI — unchanged from styles.css) */
+  --sidebar-pattern: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%232563eb' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+
+  /* Background blobs (unchanged) */
+  --bg-blob-1: radial-gradient(circle at 10% 20%, rgba(37, 99, 235, 0.03) 0%, transparent 50%);
+  --bg-blob-2: radial-gradient(circle at 90% 80%, rgba(16, 185, 129, 0.03) 0%, transparent 50%);
+  --bg-blob-3: radial-gradient(circle at 50% 50%, rgba(255, 199, 44, 0.02) 0%, transparent 50%);
+
+  /* Glass tokens (from onboarding-ui.css) */
+  --glass-bg: rgba(255, 255, 255, 0.12);
+  --glass-bg-strong: rgba(255, 255, 255, 0.22);
+  --glass-border: rgba(255, 255, 255, 0.28);
+  --glass-blur: 16px;
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
+  --glass-radius: 18px;
+
+  /* Layout */
+  --sticky-gap: 1rem;
+  --auth-z: 1030;
+  --sidebar-width: 150px;
+  --sidebar-width-admin: 240px;
+
+  /* Page background images (from onboarding-ui.css) */
+  --page-bg-1: url("/images/bg1.jpg");
+  --page-bg-2: url("/images/bg2.jpg");
+}
+
+/* Dark mode — identical values to styles.css body.dark-mode */
+body.dark-mode {
+  --primary: #60a5fa;
+  --secondary: #e0f2fe;
+  --accent: #fcd34d;
+  --live-red: #ef4444;
+  --background: #1f2937;
+  --surface: #374151;
+  --text-color: #f9fafb;
+  --shadow-color: rgba(0, 0, 0, 0.5);
+
+  --sidebar-pattern: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%2360a5fa' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+
+  --bg-blob-1: radial-gradient(circle at 10% 20%, rgba(96, 165, 250, 0.05) 0%, transparent 50%);
+  --bg-blob-2: radial-gradient(circle at 90% 80%, rgba(16, 185, 129, 0.05) 0%, transparent 50%);
+  --bg-blob-3: radial-gradient(circle at 50% 50%, rgba(252, 211, 77, 0.04) 0%, transparent 50%);
+
+  --glass-bg: rgba(17, 24, 39, 0.55);
+  --glass-bg-strong: rgba(31, 41, 55, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.10);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.55);
+}

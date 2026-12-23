@@ -1,0 +1,271 @@
+/* ============================================================
+   VIOLENCE TRACKER + RISK MAP
+   ============================================================ */
+
+.violence-hero {
+  background: linear-gradient(135deg, #7f1d1d, #dc2626);
+  padding: 3rem 2rem;
+  border-radius: 20px;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: white;
+}
+.violence-hero h1 { font-size: 2.8rem; font-weight: 900; }
+.violence-hero p { font-size: 1.1rem; opacity: 0.92; }
+
+.violence-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.violence-stat {
+  background: var(--glass-bg-strong);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  border: 1px solid var(--glass-border);
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: var(--glass-shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.violence-stat:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 44px rgba(0, 0, 0, 0.28);
+}
+.violence-stat h3 { font-size: 2rem; }
+.violence-stat .label { font-size: 0.9rem; opacity: 0.7; }
+.violence-stat.critical h3 { color: var(--live-red); }
+.violence-stat.high h3     { color: #f59e0b; }
+.violence-stat.medium h3   { color: #3b82f6; }
+.violence-stat.low h3      { color: var(--success); }
+
+/* ---------- Map container ---------- */
+.violence-map-wrap {
+  background: var(--glass-bg-strong);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  padding: 1rem;
+  box-shadow: var(--glass-shadow);
+  margin-bottom: 2rem;
+}
+.violence-map {
+  height: 520px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--background);
+}
+.violence-map .leaflet-container {
+  background: #0f172a;
+  font-family: 'Inter', sans-serif;
+}
+.violence-map .leaflet-popup-content-wrapper {
+  background: var(--surface);
+  color: var(--text-color);
+  border-radius: 10px;
+}
+.violence-map .leaflet-popup-tip { background: var(--surface); }
+
+.map-legend {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 1rem;
+  font-size: 0.85rem;
+}
+.map-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.map-legend-item .dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+/* ---------- Filters ---------- */
+.violence-filters {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  border-radius: 16px;
+  background: var(--glass-bg-strong);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+.violence-filters select,
+.violence-filters input {
+  padding: 0.6rem 0.9rem;
+  border: 2px solid var(--glass-border);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.10);
+  color: var(--text-color);
+  font-size: 0.9rem;
+  flex: 1;
+  min-width: 140px;
+}
+body.dark-mode .violence-filters select,
+body.dark-mode .violence-filters input {
+  background: rgba(17, 24, 39, 0.55);
+}
+.violence-filters select:focus,
+.violence-filters input:focus { border-color: var(--primary); outline: none; }
+
+/* ---------- Incident card ---------- */
+.incident-card {
+  background: var(--glass-bg-strong);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  box-shadow: var(--glass-shadow);
+  border-left: 5px solid var(--primary);
+  transition: all 0.3s ease;
+  animation: fadeInUp 0.5s ease;
+}
+.incident-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px var(--shadow-color);
+}
+.incident-card.critical { border-left-color: #dc2626; }
+.incident-card.high     { border-left-color: #f59e0b; }
+.incident-card.medium   { border-left-color: #3b82f6; }
+.incident-card.low      { border-left-color: var(--success); }
+.incident-card.verified { background: rgba(16, 185, 129, 0.05); }
+
+.incident-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.incident-head h3 { font-size: 1.2rem; }
+.incident-type-badge {
+  padding: 0.25rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  background: var(--background);
+  color: var(--text-color);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.incident-meta {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin: 0.5rem 0;
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
+.incident-meta .source {
+  padding: 0.1rem 0.55rem;
+  border-radius: 50px;
+  background: rgba(37, 99, 235, 0.12);
+  color: var(--primary);
+  font-weight: 700;
+}
+.incident-meta .source.external {
+  background: rgba(16, 185, 129, 0.12);
+  color: var(--success);
+}
+
+/* ---------- Submit form ---------- */
+.violence-form {
+  background: var(--glass-bg-strong);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  border: 1px solid var(--glass-border);
+  padding: 2rem;
+  border-radius: 16px;
+  margin-bottom: 2rem;
+  box-shadow: var(--glass-shadow);
+}
+.violence-form h3 { display: flex; align-items: center; gap: 0.5rem; }
+.violence-form textarea {
+  width: 100%;
+  padding: 1rem;
+  border: 2px solid var(--glass-border);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.10);
+  color: var(--text-color);
+  font-size: 1rem;
+  min-height: 100px;
+  resize: vertical;
+}
+body.dark-mode .violence-form textarea { background: rgba(17, 24, 39, 0.55); }
+.violence-form textarea:focus { border-color: var(--primary); outline: none; }
+.violence-form .form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+.violence-form .form-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+.violence-form input, .violence-form select {
+  padding: 0.75rem;
+  border: 2px solid var(--glass-border);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.10);
+  color: var(--text-color);
+  font-size: 1rem;
+  width: 100%;
+}
+body.dark-mode .violence-form input,
+body.dark-mode .violence-form select {
+  background: rgba(17, 24, 39, 0.55);
+}
+.violence-form input:focus, .violence-form select:focus {
+  border-color: var(--primary); outline: none;
+}
+
+.submit-violence-btn {
+  background: var(--live-red);
+  color: white;
+  border: none;
+  padding: 0.85rem 2rem;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.submit-violence-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(220, 38, 38, 0.4);
+}
+.submit-violence-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+@media (max-width: 768px) {
+  .violence-hero h1 { font-size: 2rem; }
+  .violence-map { height: 380px; }
+  .violence-form .form-row { grid-template-columns: 1fr; }
+  .violence-form .form-row-2 { grid-template-columns: 1fr; }
+  .violence-stats { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 480px) {
+  .violence-stats { grid-template-columns: 1fr; }
+}

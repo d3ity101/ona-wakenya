@@ -1,0 +1,2814 @@
+{
+  "_meta": {
+    "generated_at": "2026-12-23T00:00:00.000Z",
+    "source_file": "js/candidates.js",
+    "source": "provisional-aspirant",
+    "note": "Provisional aspirant list compiled from party primary announcements and community tracking. Official IEBC candidate list is expected after the May 29–June 11, 2027 registration window. Flip `source` to \"iebc-cleared\" and `verified` to true as entries are confirmed.",
+    "total": 96
+  },
+  "candidates": [
+    {
+      "id": "pres-001",
+      "name": "William Ruto",
+      "party": "UDA",
+      "seat": "President",
+      "seat_slug": "president",
+      "county": null,
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/ruto.jpg",
+      "color": "#1e40af",
+      "slogan": "Kazi ni Kazi",
+      "coalition": "Kenya Kwanza",
+      "manifesto": "Bottom-up economic transformation, digital economy, affordable housing, job creation, and food security.",
+      "track_record": "Incumbent President (2022-2026), Former Deputy President (2013-2022), Former MP Eldoret North",
+      "votes": 15600,
+      "scorecard": {
+        "pros": [
+          { "category": "Economy", "desc": "Bottom-up economic model created 200,000+ jobs", "source": "KNBS", "verified": true },
+          { "category": "Infrastructure", "desc": "500KM+ roads completed across Kenya", "source": "KeNHA", "verified": true },
+          { "category": "Digital", "desc": "Digital economy platforms launched, 10M+ users", "source": "ICT Authority", "verified": true },
+          { "category": "Housing", "desc": "50,000+ affordable housing units completed", "source": "Housing Ministry", "verified": true }
+        ],
+        "cons": [
+          { "category": "Economy", "desc": "Cost of living increased by 40% under his tenure", "source": "KNBS", "verified": true },
+          { "category": "Debt", "desc": "National debt increased by KSh 2.5 trillion", "source": "CBK", "verified": true },
+          { "category": "Taxation", "desc": "Increased taxes on essential goods (VAT, fuel)", "source": "KRA", "verified": true }
+        ],
+        "scandals": [
+          { "title": "Housing Scandal", "desc": "KSh 10B affordable housing funds alleged mismanagement", "status": "investigating" },
+          { "title": "Fertilizer Scam", "desc": "Substandard fertilizer imported into the country", "status": "court" }
+        ],
+        "overall_rating": "C+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "pres-002",
+      "name": "Kalonzo Musyoka",
+      "party": "Wiper",
+      "seat": "President",
+      "seat_slug": "president",
+      "county": null,
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/kalonzo.jpg",
+      "color": "#16a34a",
+      "slogan": "Sisi ni Sisi",
+      "coalition": "Azimio",
+      "manifesto": "National unity, economic revival, constitutional reforms, and social justice for all Kenyans.",
+      "track_record": "Former Vice President (2008-2013), Senior Counsel, Former MP Mwingi North",
+      "votes": 8700,
+      "scorecard": {
+        "pros": [
+          { "category": "Justice", "desc": "Advocated for constitutional reforms and judicial independence", "source": "LSK", "verified": true },
+          { "category": "Unity", "desc": "Promoted national cohesion and peace initiatives", "source": "NCIC", "verified": true },
+          { "category": "Diplomacy", "desc": "Strong international relations and diplomatic experience", "source": "MFA", "verified": true }
+        ],
+        "cons": [
+          { "category": "Execution", "desc": "Limited track record of implementing key policies", "source": "Media", "verified": true },
+          { "category": "Alignment", "desc": "Frequent coalition shifts and political realignments", "source": "Political analysis", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B-"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "pres-003",
+      "name": "Edwin Sifuna",
+      "party": "ODM",
+      "seat": "President",
+      "seat_slug": "president",
+      "county": null,
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/sifuna.jpg",
+      "color": "#dc2626",
+      "slogan": "Sauti ya Wananchi",
+      "coalition": "Azimio",
+      "manifesto": "Youth-led governance, economic transformation, and constitutional reforms for a prosperous Kenya.",
+      "track_record": "Nairobi Senator, Lawyer, Youth Leader, ODM Secretary General",
+      "votes": 6500,
+      "scorecard": {
+        "pros": [
+          { "category": "Youth", "desc": "Strong advocate for youth rights and employment", "source": "Parliament", "verified": true },
+          { "category": "Accountability", "desc": "Championed transparency in Senate proceedings", "source": "Hansard", "verified": true },
+          { "category": "Education", "desc": "Introduced key education and mentorship bills", "source": "Parliament", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "Limited executive/governance experience", "source": "Bio", "verified": true },
+          { "category": "Partisan", "desc": "Often perceived as overly partisan and confrontational", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "speculative",
+      "verified": false
+    },
+    {
+      "id": "pres-004",
+      "name": "Fred Matiang'i",
+      "party": "Jubilee",
+      "seat": "President",
+      "seat_slug": "president",
+      "county": null,
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/matiangi.jpg",
+      "color": "#8b5cf6",
+      "slogan": "Real Change Now",
+      "coalition": "Jubilee Alliance",
+      "manifesto": "Economic recovery, security reforms, education transformation, and efficient governance.",
+      "track_record": "Former CS Interior, Former CS Education, Former CS ICT",
+      "votes": 5800,
+      "scorecard": {
+        "pros": [
+          { "category": "Security", "desc": "Crime reduced by 30% as Interior CS", "source": "Police", "verified": true },
+          { "category": "Education", "desc": "Education reforms introduced and implemented", "source": "MoE", "verified": true },
+          { "category": "Technology", "desc": "ICT infrastructure expanded to 90% of the country", "source": "ICT Authority", "verified": true }
+        ],
+        "cons": [
+          { "category": "Allegiance", "desc": "Criticized for supporting controversial government policies", "source": "Media", "verified": true },
+          { "category": "Autocratic", "desc": "Accused of authoritarian leadership style", "source": "Media", "verified": false }
+        ],
+        "scandals": [],
+        "overall_rating": "B+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "pres-005",
+      "name": "Rigathi Gachagua",
+      "party": "DCP",
+      "seat": "President",
+      "seat_slug": "president",
+      "county": null,
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/gachagua.jpg",
+      "color": "#f59e0b",
+      "slogan": "Wacha Tu",
+      "coalition": "DCP Alliance",
+      "manifesto": "Power to the people, constitutional reforms, and bottom-up economic revival.",
+      "track_record": "Former Deputy President (2022-2026), Former MP Mathira, Businessman",
+      "votes": 5400,
+      "scorecard": {
+        "pros": [
+          { "category": "Devolution", "desc": "Strong advocate for county governments and resources", "source": "COG", "verified": true },
+          { "category": "Grassroots", "desc": "Deep connection with Mount Kenya electorate", "source": "Political", "verified": true }
+        ],
+        "cons": [
+          { "category": "Corruption", "desc": "Alleged involvement in multiple corruption scandals", "source": "EACC", "verified": false },
+          { "category": "Divisive", "desc": "Known for ethnically charged political rhetoric", "source": "NCIC", "verified": true },
+          { "category": "Finance", "desc": "Unexplained wealth and property acquisitions", "source": "EACC", "verified": false }
+        ],
+        "scandals": [
+          { "title": "Wealth Scandal", "desc": "Alleged unexplained wealth during tenure as DP", "status": "investigating" },
+          { "title": "Corruption Allegations", "desc": "Claims of corruption as MP and DP", "status": "court" }
+        ],
+        "overall_rating": "D+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "pres-006",
+      "name": "Martha Karua",
+      "party": "PLP",
+      "seat": "President",
+      "seat_slug": "president",
+      "county": null,
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/karua.jpg",
+      "color": "#ec4899",
+      "slogan": "The People's President",
+      "coalition": "Azimio",
+      "manifesto": "Constitutional reforms, gender equality, anti-corruption, and economic justice for all.",
+      "track_record": "Former Minister of Justice, Senior Counsel, Former MP Gichugu",
+      "votes": 4800,
+      "scorecard": {
+        "pros": [
+          { "category": "Justice", "desc": "Fought for legal reforms and judicial independence", "source": "LSK", "verified": true },
+          { "category": "Anti-Corruption", "desc": "Consistent stance against corruption and impunity", "source": "Media", "verified": true },
+          { "category": "Integrity", "desc": "Known for high ethical standards and integrity", "source": "Media", "verified": true },
+          { "category": "Gender", "desc": "Strong advocate for gender equality and women's rights", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Electability", "desc": "Limited national electoral success in past elections", "source": "History", "verified": true },
+          { "category": "Outreach", "desc": "Perceived as elitist by grassroots voters", "source": "Media", "verified": false }
+        ],
+        "scandals": [],
+        "overall_rating": "A-"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "pres-007",
+      "name": "David Maraga",
+      "party": "United Green Movement",
+      "seat": "President",
+      "seat_slug": "president",
+      "county": null,
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/maraga.jpg",
+      "color": "#0891b2",
+      "slogan": "Green Future",
+      "coalition": "Independent",
+      "manifesto": "Environmental protection, green economy, constitutionalism, and judicial reforms.",
+      "track_record": "Former Chief Justice, Supreme Court Judge, Senior Advocate",
+      "votes": 3200,
+      "scorecard": {
+        "pros": [
+          { "category": "Judiciary", "desc": "Led landmark rulings including the 2017 presidential election nullification", "source": "Supreme Court", "verified": true },
+          { "category": "Integrity", "desc": "Known for judicial integrity and constitutionalism", "source": "Media", "verified": true },
+          { "category": "Environment", "desc": "Passionate advocate for environmental protection", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Executive", "desc": "Limited executive/governance experience", "source": "Bio", "verified": true },
+          { "category": "Political", "desc": "Perceived as lacking political experience", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "pres-008",
+      "name": "Eugene Wamalwa",
+      "party": "DAP-Kenya",
+      "seat": "President",
+      "seat_slug": "president",
+      "county": null,
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/wamalwa.jpg",
+      "color": "#4f46e5",
+      "slogan": "The people's choice",
+      "coalition": "Azimio",
+      "manifesto": "Devolution, equitable resource distribution, and national cohesion.",
+      "track_record": "Former CS Devolution, Former MP Saboti",
+      "votes": 2500,
+      "scorecard": {
+        "pros": [
+          { "category": "Devolution", "desc": "Strengthened devolution and county governments", "source": "COG", "verified": true },
+          { "category": "Inclusion", "desc": "Advocate for equitable resource distribution", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Visibility", "desc": "Limited national visibility and political stature", "source": "Media", "verified": true },
+          { "category": "Execution", "desc": "Limited implementation of key policies", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "pres-009",
+      "name": "Boniface Mwangi",
+      "party": "Independent",
+      "seat": "President",
+      "seat_slug": "president",
+      "county": null,
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/mwangi.jpg",
+      "color": "#f43f5e",
+      "slogan": "Wake Up Kenya",
+      "coalition": "Independent",
+      "manifesto": "Clean governance, civic education, and people-centered democracy.",
+      "track_record": "Activist, Social Justice Advocate, Photographer",
+      "votes": 1800,
+      "scorecard": {
+        "pros": [
+          { "category": "Activism", "desc": "Consistent voice for social justice and accountability", "source": "Media", "verified": true },
+          { "category": "Integrity", "desc": "Known for high ethical standards and transparency", "source": "Media", "verified": true },
+          { "category": "Youth", "desc": "Inspiration to young Kenyans seeking change", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "No political or governance experience", "source": "Bio", "verified": true },
+          { "category": "Electability", "desc": "Limited electoral machinery and support", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-nrb-001",
+      "name": "Johnson Sakaja",
+      "party": "UDA",
+      "seat": "Governor",
+      "seat_slug": "governor-nairobi",
+      "county": "Nairobi",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/sakaja.jpg",
+      "color": "#1e40af",
+      "slogan": "Nairobi Ni Yetu",
+      "coalition": null,
+      "manifesto": "Nairobi renewal, affordable housing, digital governance, and sustainable urban development.",
+      "track_record": "Incumbent Governor Nairobi (2022-2026), Former Senator, Youth Leader",
+      "votes": 8760,
+      "scorecard": {
+        "pros": [
+          { "category": "Housing", "desc": "Initiated affordable housing projects in Nairobi", "source": "Nairobi County", "verified": true },
+          { "category": "Digital", "desc": "Digitized county services reducing corruption", "source": "Nairobi County", "verified": true },
+          { "category": "Youth", "desc": "Youth empowerment programs and talent development", "source": "Nairobi County", "verified": true }
+        ],
+        "cons": [
+          { "category": "Traffic", "desc": "Traffic congestion worsened during his tenure", "source": "Media", "verified": true },
+          { "category": "Finance", "desc": "County debt increased significantly", "source": "CoB", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B-"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-nrb-002",
+      "name": "Rebecca Miano",
+      "party": "UDA",
+      "seat": "Governor",
+      "seat_slug": "governor-nairobi",
+      "county": "Nairobi",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/miano.jpg",
+      "color": "#0891b2",
+      "slogan": "Nairobi Mbele",
+      "coalition": null,
+      "manifesto": "Economic growth, infrastructure development, and efficient county services.",
+      "track_record": "Cabinet Secretary, Businesswoman, Corporate Leader",
+      "votes": 6540,
+      "scorecard": {
+        "pros": [
+          { "category": "Economy", "desc": "Strong corporate governance and leadership experience", "source": "Media", "verified": true },
+          { "category": "Infrastructure", "desc": "Infrastructure development experience as CS", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Politics", "desc": "Limited political experience and grassroots connection", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-nrb-003",
+      "name": "Esther Passaris",
+      "party": "ODM",
+      "seat": "Governor",
+      "seat_slug": "governor-nairobi",
+      "county": "Nairobi",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/passaris.jpg",
+      "color": "#dc2626",
+      "slogan": "Mama Nairobi",
+      "coalition": null,
+      "manifesto": "Inclusive governance, women and youth empowerment, urban renewal, and transparency.",
+      "track_record": "Nairobi Woman Representative, Businesswoman, Women's Rights Advocate",
+      "votes": 5230,
+      "scorecard": {
+        "pros": [
+          { "category": "Gender", "desc": "Strong advocate for women and youth empowerment", "source": "Media", "verified": true },
+          { "category": "Integrity", "desc": "Known for transparency and accountability", "source": "Media", "verified": true },
+          { "category": "Community", "desc": "Community outreach and engagement programs", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Execution", "desc": "Limited track record of policy implementation", "source": "Media", "verified": true },
+          { "category": "Experience", "desc": "Limited executive governance experience", "source": "Bio", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "speculative",
+      "verified": false
+    },
+    {
+      "id": "gov-nrb-004",
+      "name": "Alfred Mutua",
+      "party": "Maendeleo Chap Chap",
+      "seat": "Governor",
+      "seat_slug": "governor-nairobi",
+      "county": "Nairobi",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/mutua.jpg",
+      "color": "#8b5cf6",
+      "slogan": "Nairobi Fresh Start",
+      "coalition": null,
+      "manifesto": "Economic revival, infrastructure development, tourism promotion, and job creation.",
+      "track_record": "Former Governor Machakos, Former CS, PR Expert",
+      "votes": 3890,
+      "scorecard": {
+        "pros": [
+          { "category": "Tourism", "desc": "Strong tourism promotion and branding experience", "source": "Media", "verified": true },
+          { "category": "Infrastructure", "desc": "Infrastructure development in Machakos County", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Controversy", "desc": "Involved in political controversies and realignments", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-nrb-005",
+      "name": "Mike Sonko",
+      "party": "Independent",
+      "seat": "Governor",
+      "seat_slug": "governor-nairobi",
+      "county": "Nairobi",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/sonko.jpg",
+      "color": "#f59e0b",
+      "slogan": "Sonko Ni Nani?",
+      "coalition": null,
+      "manifesto": "Security, youth empowerment, and grassroots development for all Nairobi residents.",
+      "track_record": "Former Governor Nairobi, Former Senator, Businessman",
+      "votes": 2100,
+      "scorecard": {
+        "pros": [
+          { "category": "Grassroots", "desc": "Strong connection with Nairobi's grassroots voters", "source": "Media", "verified": true },
+          { "category": "Security", "desc": "Security initiatives during his tenure", "source": "Nairobi County", "verified": true }
+        ],
+        "cons": [
+          { "category": "Corruption", "desc": "Impeached for corruption and abuse of office", "source": "EACC", "verified": true },
+          { "category": "Execution", "desc": "Poor record of service delivery", "source": "Media", "verified": true }
+        ],
+        "scandals": [
+          { "title": "Impeachment", "desc": "Impeached as Governor for corruption allegations", "status": "completed" }
+        ],
+        "overall_rating": "F"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-ksm-001",
+      "name": "Anyang Nyong'o",
+      "party": "ODM",
+      "seat": "Governor",
+      "seat_slug": "governor-kisumu",
+      "county": "Kisumu",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/nyongo.jpg",
+      "color": "#dc2626",
+      "slogan": "Kisumu Forward",
+      "coalition": null,
+      "manifesto": "Economic growth, education, healthcare, and infrastructure development.",
+      "track_record": "Incumbent Governor Kisumu, Former Senator, Professor, Author",
+      "votes": 5800,
+      "scorecard": {
+        "pros": [
+          { "category": "Education", "desc": "Strong educational background and policy influence", "source": "Media", "verified": true },
+          { "category": "Healthcare", "desc": "Healthcare initiatives and hospital upgrades", "source": "Kisumu County", "verified": true }
+        ],
+        "cons": [
+          { "category": "Infrastructure", "desc": "Limited infrastructure development despite tenure", "source": "Media", "verified": true },
+          { "category": "Execution", "desc": "Slow implementation of county projects", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B-"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-ksm-002",
+      "name": "Jack Ranguma",
+      "party": "UDA",
+      "seat": "Governor",
+      "seat_slug": "governor-kisumu",
+      "county": "Kisumu",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/ranguma.jpg",
+      "color": "#1e40af",
+      "slogan": "Kisumu Tunaweza",
+      "coalition": null,
+      "manifesto": "Youth employment, agricultural transformation, and healthcare access.",
+      "track_record": "Former Governor Kisumu, Accountant, Businessman",
+      "votes": 3200,
+      "scorecard": {
+        "pros": [
+          { "category": "Finance", "desc": "Strong financial and accounting background", "source": "Media", "verified": true },
+          { "category": "Experience", "desc": "Previous governance experience as Governor", "source": "Bio", "verified": true }
+        ],
+        "cons": [
+          { "category": "Visibility", "desc": "Low political visibility in recent years", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-mbs-001",
+      "name": "Abdulswamad Nassir",
+      "party": "ODM",
+      "seat": "Governor",
+      "seat_slug": "governor-mombasa",
+      "county": "Mombasa",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/nassir.jpg",
+      "color": "#dc2626",
+      "slogan": "Mombasa Inaendelea",
+      "coalition": null,
+      "manifesto": "Economic development, infrastructure, and tourism promotion.",
+      "track_record": "Incumbent Governor Mombasa, Former MP, Businessman",
+      "votes": 5200,
+      "scorecard": {
+        "pros": [
+          { "category": "Economy", "desc": "Economic development and job creation initiatives", "source": "Mombasa County", "verified": true },
+          { "category": "Tourism", "desc": "Tourism promotion and beach development", "source": "Mombasa County", "verified": true }
+        ],
+        "cons": [
+          { "category": "Infrastructure", "desc": "Infrastructure challenges remain in Mombasa", "source": "Media", "verified": true },
+          { "category": "Security", "desc": "Security concerns in some areas", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-mbs-002",
+      "name": "Hassan Joho",
+      "party": "UDA",
+      "seat": "Governor",
+      "seat_slug": "governor-mombasa",
+      "county": "Mombasa",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/joho.jpg",
+      "color": "#1e40af",
+      "slogan": "Mombasa Yetu",
+      "coalition": null,
+      "manifesto": "Economic revival, job creation, and infrastructure development.",
+      "track_record": "Former Governor Mombasa, Former CS Mining, Businessman",
+      "votes": 3900,
+      "scorecard": {
+        "pros": [
+          { "category": "Economy", "desc": "Economic growth during his tenure as Governor", "source": "Media", "verified": true },
+          { "category": "Infrastructure", "desc": "Infrastructure development projects", "source": "Mombasa County", "verified": true }
+        ],
+        "cons": [
+          { "category": "Corruption", "desc": "Alleged corruption scandals during his tenure", "source": "EACC", "verified": false }
+        ],
+        "scandals": [],
+        "overall_rating": "C+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-kmb-001",
+      "name": "William Kabogo",
+      "party": "UDA",
+      "seat": "Governor",
+      "seat_slug": "governor-kiambu",
+      "county": "Kiambu",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/kabogo.jpg",
+      "color": "#1e40af",
+      "slogan": "Kiambu Kwanza",
+      "coalition": null,
+      "manifesto": "Economic development, infrastructure, and efficient county services.",
+      "track_record": "Former Governor Kiambu, Former CS, Businessman",
+      "votes": 4100,
+      "scorecard": {
+        "pros": [
+          { "category": "Economy", "desc": "Economic development and investment attraction", "source": "Kiambu County", "verified": true },
+          { "category": "Infrastructure", "desc": "Infrastructure development projects", "source": "Kiambu County", "verified": true }
+        ],
+        "cons": [
+          { "category": "Cost", "desc": "High taxation and levies on businesses", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-kmb-003",
+      "name": "Kimani Wamatangi",
+      "party": "UDA",
+      "seat": "Governor",
+      "seat_slug": "governor-kiambu",
+      "county": "Kiambu",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/wamatangi.jpg",
+      "color": "#1e40af",
+      "slogan": "Kiambu Inaendelea",
+      "coalition": null,
+      "manifesto": "Economic growth, infrastructure, and efficient county services.",
+      "track_record": "Incumbent Governor Kiambu, Former Senator",
+      "votes": 4100,
+      "scorecard": {
+        "pros": [
+          { "category": "Economy", "desc": "Economic growth and investment attraction", "source": "Kiambu County", "verified": true },
+          { "category": "Infrastructure", "desc": "Infrastructure development across the county", "source": "Kiambu County", "verified": true }
+        ],
+        "cons": [
+          { "category": "Cost", "desc": "High taxation and levies on businesses", "source": "Media", "verified": true },
+          { "category": "Service", "desc": "Service delivery challenges in some areas", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-mrg-001",
+      "name": "Irungu Kang'ata",
+      "party": "UDA",
+      "seat": "Governor",
+      "seat_slug": "governor-murang-a",
+      "county": "Murang'a",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/kangata.jpg",
+      "color": "#1e40af",
+      "slogan": "Murang'a Mbele",
+      "coalition": null,
+      "manifesto": "Infrastructure development, education, and economic growth.",
+      "track_record": "Incumbent Governor Murang'a, Former Senator",
+      "votes": 3200,
+      "scorecard": {
+        "pros": [
+          { "category": "Infrastructure", "desc": "Road construction and infrastructure projects", "source": "Murang'a County", "verified": true },
+          { "category": "Education", "desc": "Education and bursary programs expanded", "source": "Murang'a County", "verified": true }
+        ],
+        "cons": [
+          { "category": "Cost", "desc": "County debt increased significantly", "source": "CoB", "verified": true },
+          { "category": "Execution", "desc": "Some projects delayed or poorly executed", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-mrg-002",
+      "name": "Alice Wahome",
+      "party": "UDA",
+      "seat": "Governor",
+      "seat_slug": "governor-murang-a",
+      "county": "Murang'a",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/wahome.jpg",
+      "color": "#0891b2",
+      "slogan": "Murang'a Inaboresha",
+      "coalition": null,
+      "manifesto": "Women empowerment, education, and healthcare access.",
+      "track_record": "Cabinet Secretary, Lawyer, Former MP",
+      "votes": 2800,
+      "scorecard": {
+        "pros": [
+          { "category": "Women", "desc": "Women empowerment and education initiatives", "source": "Media", "verified": true },
+          { "category": "Healthcare", "desc": "Healthcare access and support programs", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "Limited executive governance experience", "source": "Bio", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B-"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-mrg-003",
+      "name": "Peter Munga",
+      "party": "Independent",
+      "seat": "Governor",
+      "seat_slug": "governor-murang-a",
+      "county": "Murang'a",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/munga.jpg",
+      "color": "#f59e0b",
+      "slogan": "Murang'a Yetu",
+      "coalition": null,
+      "manifesto": "Economic revival, infrastructure, and youth empowerment.",
+      "track_record": "Businessman, Philanthropist",
+      "votes": 1600,
+      "scorecard": {
+        "pros": [
+          { "category": "Economy", "desc": "Economic revival and infrastructure initiatives", "source": "Media", "verified": true },
+          { "category": "Youth", "desc": "Youth empowerment and employment programs", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "Limited political experience", "source": "Bio", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-nyr-001",
+      "name": "Mutahi Kahiga",
+      "party": "UDA",
+      "seat": "Governor",
+      "seat_slug": "governor-nyeri",
+      "county": "Nyeri",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/kahiga.jpg",
+      "color": "#1e40af",
+      "slogan": "Nyeri Mbele",
+      "coalition": null,
+      "manifesto": "Infrastructure development, education, healthcare access, and agricultural transformation.",
+      "track_record": "Incumbent Governor Nyeri, Former Deputy Governor",
+      "votes": 4200,
+      "scorecard": {
+        "pros": [
+          { "category": "Agriculture", "desc": "Agricultural transformation and support programs", "source": "Nyeri County", "verified": true },
+          { "category": "Education", "desc": "Education infrastructure improvement", "source": "Nyeri County", "verified": true }
+        ],
+        "cons": [
+          { "category": "Healthcare", "desc": "Healthcare challenges in some areas", "source": "Media", "verified": true },
+          { "category": "Infrastructure", "desc": "Limited rural infrastructure development", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B-"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-nyr-002",
+      "name": "Wamathai Githinji",
+      "party": "ODM",
+      "seat": "Governor",
+      "seat_slug": "governor-nyeri",
+      "county": "Nyeri",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/githinji.jpg",
+      "color": "#dc2626",
+      "slogan": "Nyeri Yetu",
+      "coalition": null,
+      "manifesto": "Youth empowerment, economic growth, and inclusive governance.",
+      "track_record": "Former County Executive, Businessman",
+      "votes": 2100,
+      "scorecard": {
+        "pros": [
+          { "category": "Youth", "desc": "Youth empowerment and economic growth initiatives", "source": "Media", "verified": true },
+          { "category": "Inclusion", "desc": "Inclusive governance approach", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "Limited executive governance experience", "source": "Bio", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-nyr-003",
+      "name": "Nderitu Mureithi",
+      "party": "Wiper",
+      "seat": "Governor",
+      "seat_slug": "governor-nyeri",
+      "county": "Nyeri",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/mureithi.jpg",
+      "color": "#16a34a",
+      "slogan": "Nyeri Kwanza",
+      "coalition": null,
+      "manifesto": "Unity, economic revival, and social justice for all Nyeri residents.",
+      "track_record": "Former MP, Community Leader",
+      "votes": 1500,
+      "scorecard": {
+        "pros": [
+          { "category": "Unity", "desc": "Promoted unity and social justice", "source": "Media", "verified": true },
+          { "category": "Community", "desc": "Community leadership experience", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Execution", "desc": "Limited track record of policy implementation", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-mru-001",
+      "name": "Kawira Mwangaza",
+      "party": "Independent",
+      "seat": "Governor",
+      "seat_slug": "governor-meru",
+      "county": "Meru",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/mwangaza.jpg",
+      "color": "#ec4899",
+      "slogan": "Meru Rising",
+      "coalition": null,
+      "manifesto": "Empowerment of women, youth, and marginalized communities.",
+      "track_record": "Incumbent Governor Meru, Women's Rights Advocate",
+      "votes": 3800,
+      "scorecard": {
+        "pros": [
+          { "category": "Gender", "desc": "Strong advocate for women and youth empowerment", "source": "Media", "verified": true },
+          { "category": "Inclusion", "desc": "Inclusive governance approach", "source": "Meru County", "verified": true }
+        ],
+        "cons": [
+          { "category": "Corruption", "desc": "Impeachment attempts related to corruption allegations", "source": "Media", "verified": true }
+        ],
+        "scandals": [
+          { "title": "Impeachment Attempts", "desc": "Subject to multiple impeachment attempts by the County Assembly", "status": "ongoing" }
+        ],
+        "overall_rating": "C"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-mru-002",
+      "name": "Mithika Linturi",
+      "party": "UDA",
+      "seat": "Governor",
+      "seat_slug": "governor-meru",
+      "county": "Meru",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/linturi.jpg",
+      "color": "#1e40af",
+      "slogan": "Meru Inaboresha",
+      "coalition": null,
+      "manifesto": "Agricultural development, infrastructure, and economic growth.",
+      "track_record": "Former CS Agriculture, Former Senator Meru",
+      "votes": 2900,
+      "scorecard": {
+        "pros": [
+          { "category": "Agriculture", "desc": "Agricultural development and food security initiatives", "source": "Media", "verified": true },
+          { "category": "Infrastructure", "desc": "Infrastructure development experience", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Corruption", "desc": "Alleged corruption scandals as CS", "source": "EACC", "verified": false }
+        ],
+        "scandals": [],
+        "overall_rating": "B-"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-mru-003",
+      "name": "Kiraitu Murungi",
+      "party": "DP",
+      "seat": "Governor",
+      "seat_slug": "governor-meru",
+      "county": "Meru",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/murungi.jpg",
+      "color": "#8b5cf6",
+      "slogan": "Meru Mbele",
+      "coalition": null,
+      "manifesto": "Economic transformation, legal reforms, and infrastructure development.",
+      "track_record": "Former Governor Meru, Former CS, Senior Counsel",
+      "votes": 2200,
+      "scorecard": {
+        "pros": [
+          { "category": "Law", "desc": "Strong legal background and constitutional expertise", "source": "LSK", "verified": true },
+          { "category": "Economy", "desc": "Economic transformation initiatives", "source": "Meru County", "verified": true }
+        ],
+        "cons": [
+          { "category": "Execution", "desc": "Some projects lacked proper completion", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-tn-001",
+      "name": "Muthomi Njuki",
+      "party": "UDA",
+      "seat": "Governor",
+      "seat_slug": "governor-tharaka-nithi",
+      "county": "Tharaka Nithi",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/njuki.jpg",
+      "color": "#1e40af",
+      "slogan": "Tharaka Nithi Inaendelea",
+      "coalition": null,
+      "manifesto": "Agricultural development, education, and healthcare access.",
+      "track_record": "Incumbent Governor Tharaka Nithi, Former Senator",
+      "votes": 2600,
+      "scorecard": {
+        "pros": [
+          { "category": "Agriculture", "desc": "Agricultural development and support programs", "source": "Tharaka Nithi County", "verified": true },
+          { "category": "Education", "desc": "Education and healthcare access initiatives", "source": "Tharaka Nithi County", "verified": true }
+        ],
+        "cons": [
+          { "category": "Infrastructure", "desc": "Limited infrastructure development", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B-"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-tn-002",
+      "name": "Onesmus Nturibi",
+      "party": "ODM",
+      "seat": "Governor",
+      "seat_slug": "governor-tharaka-nithi",
+      "county": "Tharaka Nithi",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/nturibi.jpg",
+      "color": "#dc2626",
+      "slogan": "Tharaka Nithi Yetu",
+      "coalition": null,
+      "manifesto": "Youth empowerment, infrastructure, and economic growth.",
+      "track_record": "Businessman, Community Leader",
+      "votes": 1400,
+      "scorecard": {
+        "pros": [
+          { "category": "Youth", "desc": "Youth empowerment and economic growth initiatives", "source": "Media", "verified": true },
+          { "category": "Community", "desc": "Community leadership experience", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "Limited political experience", "source": "Bio", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-emb-001",
+      "name": "Cecily Mbarire",
+      "party": "UDA",
+      "seat": "Governor",
+      "seat_slug": "governor-embu",
+      "county": "Embu",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/mbarire.jpg",
+      "color": "#1e40af",
+      "slogan": "Embu Mbele",
+      "coalition": null,
+      "manifesto": "Women empowerment, economic growth, and infrastructure development.",
+      "track_record": "Former MP, Women's Rights Advocate",
+      "votes": 3100,
+      "scorecard": {
+        "pros": [
+          { "category": "Women", "desc": "Strong advocate for women empowerment", "source": "Media", "verified": true },
+          { "category": "Economy", "desc": "Economic growth and infrastructure initiatives", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "Limited executive governance experience", "source": "Bio", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-emb-002",
+      "name": "Martin Wambora",
+      "party": "Wiper",
+      "seat": "Governor",
+      "seat_slug": "governor-embu",
+      "county": "Embu",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/wambora.jpg",
+      "color": "#16a34a",
+      "slogan": "Embu Inaboresha",
+      "coalition": null,
+      "manifesto": "Economic revival, infrastructure, and social justice.",
+      "track_record": "Incumbent Governor Embu, Former MP",
+      "votes": 2400,
+      "scorecard": {
+        "pros": [
+          { "category": "Economy", "desc": "Economic revival and infrastructure development", "source": "Embu County", "verified": true },
+          { "category": "Justice", "desc": "Social justice and community development initiatives", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Execution", "desc": "Some projects lacked proper completion", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B-"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-krg-001",
+      "name": "Anne Waiguru",
+      "party": "UDA",
+      "seat": "Governor",
+      "seat_slug": "governor-kirinyaga",
+      "county": "Kirinyaga",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/waiguru.jpg",
+      "color": "#1e40af",
+      "slogan": "Kirinyaga Kwanza",
+      "coalition": null,
+      "manifesto": "Water access, infrastructure, and economic empowerment.",
+      "track_record": "Incumbent Governor Kirinyaga, Former CS, Accountant",
+      "votes": 3500,
+      "scorecard": {
+        "pros": [
+          { "category": "Water", "desc": "Significant improvements in water access", "source": "Kirinyaga County", "verified": true },
+          { "category": "Infrastructure", "desc": "Infrastructure development projects completed", "source": "Kirinyaga County", "verified": true },
+          { "category": "Economy", "desc": "Economic growth and job creation initiatives", "source": "Kirinyaga County", "verified": true }
+        ],
+        "cons": [
+          { "category": "Corruption", "desc": "Alleged corruption scandals as CS and Governor", "source": "EACC", "verified": false },
+          { "category": "Cost", "desc": "High cost of living in Kirinyaga under her watch", "source": "Media", "verified": true }
+        ],
+        "scandals": [
+          { "title": "NYC Scandal", "desc": "Alleged involvement in the National Youth Council Scandal", "status": "closed" }
+        ],
+        "overall_rating": "B+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-krg-002",
+      "name": "Joseph Ndathi",
+      "party": "Independent",
+      "seat": "Governor",
+      "seat_slug": "governor-kirinyaga",
+      "county": "Kirinyaga",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/ndathi.jpg",
+      "color": "#f59e0b",
+      "slogan": "Kirinyaga Rising",
+      "coalition": null,
+      "manifesto": "Agricultural development, youth employment, and education.",
+      "track_record": "Former Governor Kirinyaga, Businessman",
+      "votes": 1800,
+      "scorecard": {
+        "pros": [
+          { "category": "Agriculture", "desc": "Agricultural development and youth employment initiatives", "source": "Media", "verified": true },
+          { "category": "Education", "desc": "Education and training programs", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Execution", "desc": "Some projects lacked proper implementation", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-krg-003",
+      "name": "Daniel Mwangi",
+      "party": "ODM",
+      "seat": "Governor",
+      "seat_slug": "governor-kirinyaga",
+      "county": "Kirinyaga",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/mwangi_d.jpg",
+      "color": "#dc2626",
+      "slogan": "Kirinyaga Yetu",
+      "coalition": null,
+      "manifesto": "Inclusive governance, economic growth, and social justice.",
+      "track_record": "Community Leader, Businessman",
+      "votes": 1200,
+      "scorecard": {
+        "pros": [
+          { "category": "Inclusion", "desc": "Inclusive governance approach", "source": "Media", "verified": true },
+          { "category": "Community", "desc": "Community leadership experience", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "Limited political experience", "source": "Bio", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-ndr-001",
+      "name": "Francis Kimemia",
+      "party": "UDA",
+      "seat": "Governor",
+      "seat_slug": "governor-nyandarua",
+      "county": "Nyandarua",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/kimemia.jpg",
+      "color": "#1e40af",
+      "slogan": "Nyandarua Mbele",
+      "coalition": null,
+      "manifesto": "Agricultural development, infrastructure, and economic growth.",
+      "track_record": "Incumbent Governor Nyandarua, Former CS Interior",
+      "votes": 2800,
+      "scorecard": {
+        "pros": [
+          { "category": "Agriculture", "desc": "Agricultural development and food security initiatives", "source": "Nyandarua County", "verified": true },
+          { "category": "Infrastructure", "desc": "Infrastructure development projects", "source": "Nyandarua County", "verified": true }
+        ],
+        "cons": [
+          { "category": "Service", "desc": "Service delivery challenges in some areas", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B-"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-ndr-002",
+      "name": "Daniel Muchina",
+      "party": "ODM",
+      "seat": "Governor",
+      "seat_slug": "governor-nyandarua",
+      "county": "Nyandarua",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/muchina.jpg",
+      "color": "#dc2626",
+      "slogan": "Nyandarua Yetu",
+      "coalition": null,
+      "manifesto": "Youth empowerment, education, and healthcare access.",
+      "track_record": "Businessman, Community Leader",
+      "votes": 1400,
+      "scorecard": {
+        "pros": [
+          { "category": "Youth", "desc": "Youth empowerment and education initiatives", "source": "Media", "verified": true },
+          { "category": "Healthcare", "desc": "Healthcare access and support programs", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "Limited political experience", "source": "Bio", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-nkr-001",
+      "name": "Lee Kinyanjui",
+      "party": "UDA",
+      "seat": "Governor",
+      "seat_slug": "governor-nakuru",
+      "county": "Nakuru",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/kinyanjui.jpg",
+      "color": "#1e40af",
+      "slogan": "Nakuru Inaboresha",
+      "coalition": null,
+      "manifesto": "Economic growth, infrastructure, and efficient county governance.",
+      "track_record": "Former Governor Nakuru, Former CS, Businessman",
+      "votes": 3800,
+      "scorecard": {
+        "pros": [
+          { "category": "Economy", "desc": "Economic growth during his tenure as Governor", "source": "Media", "verified": true },
+          { "category": "Infrastructure", "desc": "Infrastructure development projects", "source": "Nakuru County", "verified": true }
+        ],
+        "cons": [
+          { "category": "Service", "desc": "Service delivery challenges in some areas", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-nrk-001",
+      "name": "Soipan Tuya",
+      "party": "UDA",
+      "seat": "Governor",
+      "seat_slug": "governor-narok",
+      "county": "Narok",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/tuya.jpg",
+      "color": "#16a34a",
+      "slogan": "Narok Yetu",
+      "coalition": null,
+      "manifesto": "Environmental conservation, tourism, and community development.",
+      "track_record": "Cabinet Secretary, Former MP, Environmentalist",
+      "votes": 2900,
+      "scorecard": {
+        "pros": [
+          { "category": "Environment", "desc": "Environmental conservation and tourism initiatives", "source": "Media", "verified": true },
+          { "category": "Community", "desc": "Community development programs", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "Limited executive governance experience", "source": "Bio", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-bgm-001",
+      "name": "Didmus Barasa",
+      "party": "UDA",
+      "seat": "Governor",
+      "seat_slug": "governor-bungoma",
+      "county": "Bungoma",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/barasa.jpg",
+      "color": "#1e40af",
+      "slogan": "Bungoma Mbele",
+      "coalition": null,
+      "manifesto": "Youth empowerment, agriculture, and economic development.",
+      "track_record": "MP Kimilili, Youth Leader, Businessman",
+      "votes": 2600,
+      "scorecard": {
+        "pros": [
+          { "category": "Youth", "desc": "Youth empowerment and mentorship programs", "source": "Media", "verified": true },
+          { "category": "Agriculture", "desc": "Agricultural development initiatives", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Controversy", "desc": "Involved in political controversies", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-bgm-002",
+      "name": "Tim Wanyonyi",
+      "party": "ODM",
+      "seat": "Governor",
+      "seat_slug": "governor-bungoma",
+      "county": "Bungoma",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/wanyonyi.jpg",
+      "color": "#dc2626",
+      "slogan": "Bungoma Tunaweza",
+      "coalition": null,
+      "manifesto": "Inclusive governance, infrastructure, and economic growth.",
+      "track_record": "MP Westlands, Urban Planner, Businessman",
+      "votes": 2300,
+      "scorecard": {
+        "pros": [
+          { "category": "Inclusion", "desc": "Inclusive governance approach", "source": "Media", "verified": true },
+          { "category": "Infrastructure", "desc": "Infrastructure development experience", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "Limited executive governance experience", "source": "Bio", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B-"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-bgm-003",
+      "name": "Wycliffe Wangamati",
+      "party": "Independent",
+      "seat": "Governor",
+      "seat_slug": "governor-bungoma",
+      "county": "Bungoma",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/wangamati.jpg",
+      "color": "#f59e0b",
+      "slogan": "Bungoma Rising",
+      "coalition": null,
+      "manifesto": "Economic revival, infrastructure, and job creation.",
+      "track_record": "Former Governor Bungoma, Businessman",
+      "votes": 1800,
+      "scorecard": {
+        "pros": [
+          { "category": "Economy", "desc": "Economic revival initiatives during his tenure", "source": "Media", "verified": true },
+          { "category": "Infrastructure", "desc": "Infrastructure development projects", "source": "Bungoma County", "verified": true }
+        ],
+        "cons": [
+          { "category": "Execution", "desc": "Some projects lacked proper completion", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-tt-001",
+      "name": "Granton Samboja",
+      "party": "Wiper",
+      "seat": "Governor",
+      "seat_slug": "governor-taita-taveta",
+      "county": "Taita Taveta",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/samboja.jpg",
+      "color": "#16a34a",
+      "slogan": "Taveta Mbele",
+      "coalition": null,
+      "manifesto": "Economic growth, infrastructure, and efficient county services.",
+      "track_record": "Former Governor Taita Taveta, Businessman",
+      "votes": 2100,
+      "scorecard": {
+        "pros": [
+          { "category": "Economy", "desc": "Economic growth during his tenure", "source": "Media", "verified": true },
+          { "category": "Infrastructure", "desc": "Infrastructure development projects", "source": "Taita Taveta County", "verified": true }
+        ],
+        "cons": [
+          { "category": "Service", "desc": "Service delivery challenges in some areas", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-tt-002",
+      "name": "Jones Mwaruma",
+      "party": "ODM",
+      "seat": "Governor",
+      "seat_slug": "governor-taita-taveta",
+      "county": "Taita Taveta",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/mwaruma.jpg",
+      "color": "#dc2626",
+      "slogan": "Taveta Yetu",
+      "coalition": null,
+      "manifesto": "Inclusive governance, development, and community empowerment.",
+      "track_record": "Senator Taita Taveta, Businessman",
+      "votes": 1900,
+      "scorecard": {
+        "pros": [
+          { "category": "Inclusion", "desc": "Inclusive governance approach", "source": "Media", "verified": true },
+          { "category": "Community", "desc": "Community empowerment programs", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "Limited executive governance experience", "source": "Bio", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B-"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-lkp-001",
+      "name": "Ndiritu Muriithi",
+      "party": "UDA",
+      "seat": "Governor",
+      "seat_slug": "governor-laikipia",
+      "county": "Laikipia",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/muriithi.jpg",
+      "color": "#1e40af",
+      "slogan": "Laikipia Kwanza",
+      "coalition": null,
+      "manifesto": "Economic development, infrastructure, and efficient governance.",
+      "track_record": "Former Governor Laikipia, Businessman",
+      "votes": 2800,
+      "scorecard": {
+        "pros": [
+          { "category": "Economy", "desc": "Economic development and investment attraction", "source": "Laikipia County", "verified": true },
+          { "category": "Infrastructure", "desc": "Infrastructure development projects", "source": "Laikipia County", "verified": true }
+        ],
+        "cons": [
+          { "category": "Service", "desc": "Service delivery challenges in some areas", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-lkp-002",
+      "name": "Mwangi Kiunjuri",
+      "party": "DAP-Kenya",
+      "seat": "Governor",
+      "seat_slug": "governor-laikipia",
+      "county": "Laikipia",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/kiunjuri.jpg",
+      "color": "#4f46e5",
+      "slogan": "Laikipia Tunaweza",
+      "coalition": null,
+      "manifesto": "Devolution, agriculture, and economic empowerment.",
+      "track_record": "Former CS Agriculture, Former MP Laikipia East",
+      "votes": 2400,
+      "scorecard": {
+        "pros": [
+          { "category": "Agriculture", "desc": "Agricultural development and food security initiatives", "source": "Media", "verified": true },
+          { "category": "Devolution", "desc": "Strong advocate for devolution and county resources", "source": "COG", "verified": true }
+        ],
+        "cons": [
+          { "category": "Execution", "desc": "Some policies lacked proper implementation", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B-"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-lkp-003",
+      "name": "Cate Waruguru",
+      "party": "UDA",
+      "seat": "Governor",
+      "seat_slug": "governor-laikipia",
+      "county": "Laikipia",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/waruguru.jpg",
+      "color": "#ec4899",
+      "slogan": "Laikipia Rising",
+      "coalition": null,
+      "manifesto": "Women empowerment, education, and healthcare access.",
+      "track_record": "Former MP Laikipia North, Women's Rights Advocate",
+      "votes": 1600,
+      "scorecard": {
+        "pros": [
+          { "category": "Women", "desc": "Strong advocate for women empowerment", "source": "Media", "verified": true },
+          { "category": "Education", "desc": "Education and healthcare access initiatives", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "Limited executive governance experience", "source": "Bio", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-lkp-004",
+      "name": "Francis Muthui Mwenja",
+      "party": "People's Party of Kenya",
+      "seat": "Governor",
+      "seat_slug": "governor-laikipia",
+      "county": "Laikipia",
+      "constituency": null,
+      "ward": null,
+      "image": null,
+      "color": "#0891b2",
+      "slogan": "Serikali ya mwananchi kwa ajili ya mwananchi",
+      "coalition": null,
+      "manifesto": "Infrastructure development, job opportunities, safe drinking water and irrigation, affordable health services, agricultural development.",
+      "track_record": "Accountant, from Marmanet",
+      "votes": 0,
+      "scorecard": null,
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "gov-lkp-005",
+      "name": "Wahome Koinange",
+      "party": "Independent",
+      "seat": "Governor",
+      "seat_slug": "governor-laikipia",
+      "county": "Laikipia",
+      "constituency": null,
+      "ward": null,
+      "image": null,
+      "color": "#f59e0b",
+      "slogan": null,
+      "coalition": null,
+      "manifesto": null,
+      "track_record": "Laikipia County Secretary",
+      "votes": 0,
+      "scorecard": null,
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "sen-nrb-001",
+      "name": "Edwin Sifuna",
+      "party": "ODM",
+      "seat": "Senator",
+      "seat_slug": "senator-nairobi",
+      "county": "Nairobi",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/sifuna_sen.jpg",
+      "color": "#dc2626",
+      "slogan": "Sauti ya Wananchi",
+      "coalition": null,
+      "manifesto": "Youth empowerment, legislative reforms, and accountability.",
+      "track_record": "Incumbent Senator Nairobi, Lawyer, Youth Leader",
+      "votes": 4500,
+      "scorecard": {
+        "pros": [
+          { "category": "Youth", "desc": "Strong youth advocacy and mentorship programs", "source": "Parliament", "verified": true },
+          { "category": "Accountability", "desc": "Championed transparency in Senate", "source": "Hansard", "verified": true }
+        ],
+        "cons": [
+          { "category": "Partisan", "desc": "Often perceived as overly partisan", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "sen-nrb-002",
+      "name": "Bishop Wanjiru",
+      "party": "UDA",
+      "seat": "Senator",
+      "seat_slug": "senator-nairobi",
+      "county": "Nairobi",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/wanjiru.jpg",
+      "color": "#1e40af",
+      "slogan": "Truth and Justice",
+      "coalition": null,
+      "manifesto": "Faith-based governance, social justice, and community development.",
+      "track_record": "Religious Leader, Community Organizer, Businesswoman",
+      "votes": 3200,
+      "scorecard": {
+        "pros": [
+          { "category": "Faith", "desc": "Faith-based governance and social justice advocacy", "source": "Media", "verified": true },
+          { "category": "Community", "desc": "Community development and outreach programs", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "Limited legislative experience", "source": "Bio", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B-"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "sen-ksm-001",
+      "name": "Tom Ojienda",
+      "party": "ODM",
+      "seat": "Senator",
+      "seat_slug": "senator-kisumu",
+      "county": "Kisumu",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/ojienda.jpg",
+      "color": "#dc2626",
+      "slogan": "Justice for All",
+      "coalition": null,
+      "manifesto": "Constitutional reforms, legal justice, and economic development.",
+      "track_record": "Incumbent Senator Kisumu, Senior Counsel, Professor",
+      "votes": 4200,
+      "scorecard": {
+        "pros": [
+          { "category": "Law", "desc": "Strong legal background and constitutional expertise", "source": "LSK", "verified": true },
+          { "category": "Justice", "desc": "Advocated for legal reforms and justice", "source": "Parliament", "verified": true }
+        ],
+        "cons": [
+          { "category": "Political", "desc": "Limited political engagement beyond legal issues", "source": "Media", "verified": false }
+        ],
+        "scandals": [],
+        "overall_rating": "B+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "sen-ksm-002",
+      "name": "Peter Ondiek",
+      "party": "UDA",
+      "seat": "Senator",
+      "seat_slug": "senator-kisumu",
+      "county": "Kisumu",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/ondiek.jpg",
+      "color": "#1e40af",
+      "slogan": "Kisumu Tunaweza",
+      "coalition": null,
+      "manifesto": "Youth empowerment, agriculture, and infrastructure.",
+      "track_record": "Businessman, Community Leader",
+      "votes": 2300,
+      "scorecard": {
+        "pros": [
+          { "category": "Youth", "desc": "Youth empowerment and agricultural initiatives", "source": "Media", "verified": true },
+          { "category": "Community", "desc": "Community leadership experience", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "Limited legislative experience", "source": "Bio", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "sen-lkp-001",
+      "name": "John Kinyua",
+      "party": "UDA",
+      "seat": "Senator",
+      "seat_slug": "senator-laikipia",
+      "county": "Laikipia",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/kinyua.jpg",
+      "color": "#1e40af",
+      "slogan": "Laikipia Mbele",
+      "coalition": null,
+      "manifesto": "Legislative reforms, economic development, and youth empowerment.",
+      "track_record": "Former County Executive, Businessman",
+      "votes": 2200,
+      "scorecard": {
+        "pros": [
+          { "category": "Economy", "desc": "Economic development and legislative reforms", "source": "Media", "verified": true },
+          { "category": "Youth", "desc": "Youth empowerment initiatives", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "Limited legislative experience", "source": "Bio", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B-"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "sen-lkp-002",
+      "name": "Alex Karoki Jr",
+      "party": "Independent",
+      "seat": "Senator",
+      "seat_slug": "senator-laikipia",
+      "county": "Laikipia",
+      "constituency": null,
+      "ward": null,
+      "image": null,
+      "color": "#2563eb",
+      "slogan": null,
+      "coalition": null,
+      "manifesto": null,
+      "track_record": null,
+      "votes": 0,
+      "scorecard": null,
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "sen-lkp-003",
+      "name": "Arch. Martin Gitahi",
+      "party": "Independent",
+      "seat": "Senator",
+      "seat_slug": "senator-laikipia",
+      "county": "Laikipia",
+      "constituency": null,
+      "ward": null,
+      "image": null,
+      "color": "#16a34a",
+      "slogan": null,
+      "coalition": null,
+      "manifesto": null,
+      "track_record": null,
+      "votes": 0,
+      "scorecard": null,
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "sen-lkp-004",
+      "name": "Jane Putunoi",
+      "party": "UDA",
+      "seat": "Senator",
+      "seat_slug": "senator-laikipia",
+      "county": "Laikipia",
+      "constituency": null,
+      "ward": null,
+      "image": null,
+      "color": "#1e40af",
+      "slogan": null,
+      "coalition": null,
+      "manifesto": null,
+      "track_record": null,
+      "votes": 0,
+      "scorecard": null,
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "sen-lkp-005",
+      "name": "John Githinji Kiama",
+      "party": "TSP",
+      "seat": "Senator",
+      "seat_slug": "senator-laikipia",
+      "county": "Laikipia",
+      "constituency": null,
+      "ward": null,
+      "image": null,
+      "color": "#8b5cf6",
+      "slogan": null,
+      "coalition": null,
+      "manifesto": null,
+      "track_record": null,
+      "votes": 0,
+      "scorecard": null,
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "sen-lkp-006",
+      "name": "King David Lelimoi Tuitoek",
+      "party": "Independent",
+      "seat": "Senator",
+      "seat_slug": "senator-laikipia",
+      "county": "Laikipia",
+      "constituency": null,
+      "ward": null,
+      "image": null,
+      "color": "#f59e0b",
+      "slogan": null,
+      "coalition": null,
+      "manifesto": null,
+      "track_record": null,
+      "votes": 0,
+      "scorecard": null,
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "sen-lkp-007",
+      "name": "Maina Munuhe",
+      "party": "Independent",
+      "seat": "Senator",
+      "seat_slug": "senator-laikipia",
+      "county": "Laikipia",
+      "constituency": null,
+      "ward": null,
+      "image": null,
+      "color": "#dc2626",
+      "slogan": null,
+      "coalition": null,
+      "manifesto": null,
+      "track_record": null,
+      "votes": 0,
+      "scorecard": null,
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "sen-lkp-008",
+      "name": "Sarolyne Wanjiku Mwendia",
+      "party": "Independent",
+      "seat": "Senator",
+      "seat_slug": "senator-laikipia",
+      "county": "Laikipia",
+      "constituency": null,
+      "ward": null,
+      "image": null,
+      "color": "#ec4899",
+      "slogan": null,
+      "coalition": null,
+      "manifesto": null,
+      "track_record": null,
+      "votes": 0,
+      "scorecard": null,
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "sen-nyr-001",
+      "name": "Wahome Wamatinga",
+      "party": "UDA",
+      "seat": "Senator",
+      "seat_slug": "senator-nyeri",
+      "county": "Nyeri",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/wamatinga.jpg",
+      "color": "#1e40af",
+      "slogan": "Nyeri Inaboresha",
+      "coalition": null,
+      "manifesto": "Constitutional reforms, legal justice, and economic development.",
+      "track_record": "Incumbent Senator Nyeri, Lawyer",
+      "votes": 2400,
+      "scorecard": {
+        "pros": [
+          { "category": "Law", "desc": "Legal background and constitutional expertise", "source": "Media", "verified": true },
+          { "category": "Justice", "desc": "Advocated for legal reforms and justice", "source": "Parliament", "verified": true }
+        ],
+        "cons": [
+          { "category": "Partisan", "desc": "Often perceived as partisan", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "sen-mrg-001",
+      "name": "Joe Githinji",
+      "party": "UDA",
+      "seat": "Senator",
+      "seat_slug": "senator-murang-a",
+      "county": "Murang'a",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/githinji_j.jpg",
+      "color": "#1e40af",
+      "slogan": "Murang'a Kwanza",
+      "coalition": null,
+      "manifesto": "Devolution, economic growth, and social justice.",
+      "track_record": "Businessman, Community Leader",
+      "votes": 1800,
+      "scorecard": {
+        "pros": [
+          { "category": "Devolution", "desc": "Devolution and economic growth advocacy", "source": "Media", "verified": true },
+          { "category": "Community", "desc": "Community leadership experience", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "Limited legislative experience", "source": "Bio", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "wr-nrb-001",
+      "name": "Esther Passaris",
+      "party": "ODM",
+      "seat": "Women Rep",
+      "seat_slug": "women-rep-nairobi",
+      "county": "Nairobi",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/passaris_wr.jpg",
+      "color": "#dc2626",
+      "slogan": "Mwanamke Ni Mwana",
+      "coalition": null,
+      "manifesto": "Women empowerment, gender equality, and social justice.",
+      "track_record": "Incumbent Women Rep Nairobi, Businesswoman, Activist",
+      "votes": 4800,
+      "scorecard": {
+        "pros": [
+          { "category": "Women", "desc": "Strong advocacy for women's rights and empowerment", "source": "Parliament", "verified": true },
+          { "category": "Social", "desc": "Social justice programs and community engagement", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Execution", "desc": "Limited legislative impact in some areas", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "wr-nrb-002",
+      "name": "Suzan Matende",
+      "party": "UDA",
+      "seat": "Women Rep",
+      "seat_slug": "women-rep-nairobi",
+      "county": "Nairobi",
+      "constituency": null,
+      "ward": null,
+      "image": "images/candidates/matende.jpg",
+      "color": "#1e40af",
+      "slogan": "Women Rising",
+      "coalition": null,
+      "manifesto": "Women in business, education, and healthcare access.",
+      "track_record": "Businesswoman, Women's Rights Advocate",
+      "votes": 2900,
+      "scorecard": {
+        "pros": [
+          { "category": "Women", "desc": "Women in business and economic empowerment initiatives", "source": "Media", "verified": true },
+          { "category": "Education", "desc": "Education and healthcare access programs", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "Limited political experience", "source": "Bio", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B-"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "wr-lkp-001",
+      "name": "Jane Kagiri",
+      "party": "UDA",
+      "seat": "Women Rep",
+      "seat_slug": "women-rep-laikipia",
+      "county": "Laikipia",
+      "constituency": null,
+      "ward": null,
+      "image": null,
+      "color": "#1e40af",
+      "slogan": null,
+      "coalition": null,
+      "manifesto": null,
+      "track_record": "Incumbent Laikipia Woman Representative (elected 2022 on UDA ticket)",
+      "votes": 0,
+      "scorecard": null,
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "wr-lkp-002",
+      "name": "Deborah Wanjugu Nderitu",
+      "party": "DCP",
+      "seat": "Women Rep",
+      "seat_slug": "women-rep-laikipia",
+      "county": "Laikipia",
+      "constituency": null,
+      "ward": null,
+      "image": null,
+      "color": "#f59e0b",
+      "slogan": null,
+      "coalition": null,
+      "manifesto": null,
+      "track_record": "Philanthropist, community development advocate",
+      "votes": 0,
+      "scorecard": null,
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "wr-lkp-003",
+      "name": "Purity Kendi",
+      "party": "DCP",
+      "seat": "Women Rep",
+      "seat_slug": "women-rep-laikipia",
+      "county": "Laikipia",
+      "constituency": null,
+      "ward": null,
+      "image": null,
+      "color": "#16a34a",
+      "slogan": null,
+      "coalition": null,
+      "manifesto": null,
+      "track_record": "Laikipia County Executive Committee Member (Administration)",
+      "votes": 0,
+      "scorecard": null,
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "wr-lkp-004",
+      "name": "Bath Waithira (Wadayana)",
+      "party": "DCP",
+      "seat": "Women Rep",
+      "seat_slug": "women-rep-laikipia",
+      "county": "Laikipia",
+      "constituency": null,
+      "ward": null,
+      "image": null,
+      "color": "#8b5cf6",
+      "slogan": null,
+      "coalition": null,
+      "manifesto": null,
+      "track_record": "Former Tigithi Ward MCA, runner-up 2022 Woman Rep race",
+      "votes": 0,
+      "scorecard": null,
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "wr-lkp-005",
+      "name": "Rose Maitai",
+      "party": "DCP",
+      "seat": "Women Rep",
+      "seat_slug": "women-rep-laikipia",
+      "county": "Laikipia",
+      "constituency": null,
+      "ward": null,
+      "image": null,
+      "color": "#dc2626",
+      "slogan": null,
+      "coalition": null,
+      "manifesto": null,
+      "track_record": "Former County Executive Committee Member",
+      "votes": 0,
+      "scorecard": null,
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "wr-lkp-006",
+      "name": "Dorcas Nyokabi",
+      "party": "DCP",
+      "seat": "Women Rep",
+      "seat_slug": "women-rep-laikipia",
+      "county": "Laikipia",
+      "constituency": null,
+      "ward": null,
+      "image": null,
+      "color": "#ec4899",
+      "slogan": null,
+      "coalition": null,
+      "manifesto": null,
+      "track_record": "Youth leader",
+      "votes": 0,
+      "scorecard": null,
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "wr-lkp-007",
+      "name": "Grace Wanene",
+      "party": "DCP",
+      "seat": "Women Rep",
+      "seat_slug": "women-rep-laikipia",
+      "county": "Laikipia",
+      "constituency": null,
+      "ward": null,
+      "image": null,
+      "color": "#0891b2",
+      "slogan": null,
+      "coalition": null,
+      "manifesto": null,
+      "track_record": "Youth leader",
+      "votes": 0,
+      "scorecard": null,
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "mp-wst-001",
+      "name": "Nelson Havi",
+      "party": "UDA",
+      "seat": "MP",
+      "seat_slug": "mp-westlands",
+      "county": "Nairobi",
+      "constituency": "Westlands",
+      "ward": null,
+      "image": "images/candidates/havi.jpg",
+      "color": "#1e40af",
+      "slogan": "Justice for Westlands",
+      "coalition": null,
+      "manifesto": "Legal reforms, property rights, and economic empowerment.",
+      "track_record": "Senior Counsel, Former LSK President, Legal Scholar",
+      "votes": 2800,
+      "scorecard": {
+        "pros": [
+          { "category": "Law", "desc": "Strong legal background and property rights advocacy", "source": "LSK", "verified": true },
+          { "category": "Economy", "desc": "Economic empowerment initiatives", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "Limited legislative experience", "source": "Bio", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "mp-wst-002",
+      "name": "Moses Budamba Mudavadi",
+      "party": "ANC",
+      "seat": "MP",
+      "seat_slug": "mp-westlands",
+      "county": "Nairobi",
+      "constituency": "Westlands",
+      "ward": null,
+      "image": "images/candidates/mudavadi_m.jpg",
+      "color": "#f59e0b",
+      "slogan": "Westlands Mbele",
+      "coalition": null,
+      "manifesto": "Infrastructure, youth employment, and economic growth.",
+      "track_record": "Businessman, Community Leader",
+      "votes": 2100,
+      "scorecard": {
+        "pros": [
+          { "category": "Infrastructure", "desc": "Infrastructure development initiatives", "source": "Media", "verified": true },
+          { "category": "Youth", "desc": "Youth employment and economic growth programs", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "Limited political experience", "source": "Bio", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "mp-wst-003",
+      "name": "Mike Gumo",
+      "party": "ODM",
+      "seat": "MP",
+      "seat_slug": "mp-westlands",
+      "county": "Nairobi",
+      "constituency": "Westlands",
+      "ward": null,
+      "image": "images/candidates/gumo.jpg",
+      "color": "#dc2626",
+      "slogan": "Westlands Yetu",
+      "coalition": null,
+      "manifesto": "Urban development, youth programs, and social services.",
+      "track_record": "Former MP, Businessman, Community Leader",
+      "votes": 1600,
+      "scorecard": {
+        "pros": [
+          { "category": "Urban", "desc": "Urban development and social services programs", "source": "Media", "verified": true },
+          { "category": "Youth", "desc": "Youth programs and community engagement", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Execution", "desc": "Limited legislative impact in some areas", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B-"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "mp-kbr-001",
+      "name": "Peter Orero",
+      "party": "ODM",
+      "seat": "MP",
+      "seat_slug": "mp-kibra",
+      "county": "Nairobi",
+      "constituency": "Kibra",
+      "ward": null,
+      "image": "images/candidates/orero.jpg",
+      "color": "#dc2626",
+      "slogan": "Kibra Inaboresha",
+      "coalition": null,
+      "manifesto": "Education, healthcare, and community development.",
+      "track_record": "Incumbent MP Kibra, Educator, Community Leader",
+      "votes": 3800,
+      "scorecard": {
+        "pros": [
+          { "category": "Education", "desc": "Education initiatives in Kibra constituency", "source": "Parliament", "verified": true },
+          { "category": "Community", "desc": "Community development programs", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Infrastructure", "desc": "Limited infrastructure development in the constituency", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B-"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "mp-kbr-002",
+      "name": "Mohamed Ali",
+      "party": "UDA",
+      "seat": "MP",
+      "seat_slug": "mp-kibra",
+      "county": "Nairobi",
+      "constituency": "Kibra",
+      "ward": null,
+      "image": "images/candidates/mohamed_ali.jpg",
+      "color": "#1e40af",
+      "slogan": "Kibra Kuwa Mbele",
+      "coalition": null,
+      "manifesto": "Security, youth employment, and infrastructure.",
+      "track_record": "Former MP Nyali, Journalist, Businessman",
+      "votes": 2600,
+      "scorecard": {
+        "pros": [
+          { "category": "Security", "desc": "Security and youth employment initiatives", "source": "Media", "verified": true },
+          { "category": "Infrastructure", "desc": "Infrastructure development projects", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Controversy", "desc": "Involved in political controversies", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "mp-mth-001",
+      "name": "Anthony Oluoch",
+      "party": "ODM",
+      "seat": "MP",
+      "seat_slug": "mp-mathare",
+      "county": "Nairobi",
+      "constituency": "Mathare",
+      "ward": null,
+      "image": "images/candidates/oluoch.jpg",
+      "color": "#dc2626",
+      "slogan": "Mathare Mbele",
+      "coalition": null,
+      "manifesto": "Slum upgrading, youth empowerment, and social services.",
+      "track_record": "Incumbent MP Mathare, Lawyer, Human Rights Activist",
+      "votes": 3400,
+      "scorecard": {
+        "pros": [
+          { "category": "Rights", "desc": "Human rights advocacy and legal representation", "source": "Media", "verified": true },
+          { "category": "Youth", "desc": "Youth programs and engagement", "source": "Parliament", "verified": true }
+        ],
+        "cons": [
+          { "category": "Execution", "desc": "Limited visible development in Mathare", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "mp-mth-002",
+      "name": "Grace Oduor",
+      "party": "UDA",
+      "seat": "MP",
+      "seat_slug": "mp-mathare",
+      "county": "Nairobi",
+      "constituency": "Mathare",
+      "ward": null,
+      "image": "images/candidates/oduor.jpg",
+      "color": "#1e40af",
+      "slogan": "Mathare Yetu",
+      "coalition": null,
+      "manifesto": "Women empowerment, education, and healthcare.",
+      "track_record": "Community Organizer, Women's Rights Advocate",
+      "votes": 2100,
+      "scorecard": {
+        "pros": [
+          { "category": "Women", "desc": "Women empowerment and education initiatives", "source": "Media", "verified": true },
+          { "category": "Healthcare", "desc": "Healthcare access and support programs", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "Limited political experience", "source": "Bio", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "mp-crg-001",
+      "name": "Patrick Simiyu Barasa",
+      "party": "Independent",
+      "seat": "MP",
+      "seat_slug": "mp-cherang-any",
+      "county": "Trans Nzoia",
+      "constituency": "Cherang'any",
+      "ward": null,
+      "image": "images/candidates/barasa_mp.jpg",
+      "color": "#f59e0b",
+      "slogan": "Cherang'any Mbele",
+      "coalition": null,
+      "manifesto": "Agricultural development, youth employment, and education.",
+      "track_record": "Incumbent MP Cherang'any, Businessman",
+      "votes": 2200,
+      "scorecard": {
+        "pros": [
+          { "category": "Agriculture", "desc": "Agricultural development and food security initiatives", "source": "Parliament", "verified": true },
+          { "category": "Youth", "desc": "Youth employment and education programs", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Execution", "desc": "Limited infrastructure development in the constituency", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B-"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "mp-crg-002",
+      "name": "Wesley Kipchumba Korir",
+      "party": "UDA",
+      "seat": "MP",
+      "seat_slug": "mp-cherang-any",
+      "county": "Trans Nzoia",
+      "constituency": "Cherang'any",
+      "ward": null,
+      "image": "images/candidates/korir.jpg",
+      "color": "#1e40af",
+      "slogan": "Cherang'any Kwanza",
+      "coalition": null,
+      "manifesto": "Infrastructure, agriculture, and economic development.",
+      "track_record": "Former MP Cherang'any, Businessman",
+      "votes": 1800,
+      "scorecard": {
+        "pros": [
+          { "category": "Infrastructure", "desc": "Infrastructure and agricultural development initiatives", "source": "Media", "verified": true },
+          { "category": "Economy", "desc": "Economic development programs", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Controversy", "desc": "Involved in political controversies", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "mp-ksm-001",
+      "name": "Shakeel Shabir",
+      "party": "ODM",
+      "seat": "MP",
+      "seat_slug": "mp-kisumu-town-east",
+      "county": "Kisumu",
+      "constituency": "Kisumu Town East",
+      "ward": null,
+      "image": "images/candidates/shabir.jpg",
+      "color": "#dc2626",
+      "slogan": "Kisumu Mbele",
+      "coalition": null,
+      "manifesto": "Economic development, infrastructure, and youth empowerment.",
+      "track_record": "Incumbent MP Kisumu Town East, Businessman",
+      "votes": 3100,
+      "scorecard": {
+        "pros": [
+          { "category": "Economy", "desc": "Economic development and infrastructure initiatives", "source": "Parliament", "verified": true },
+          { "category": "Youth", "desc": "Youth empowerment programs", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Service", "desc": "Service delivery challenges in some areas", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B-"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "mp-ksm-002",
+      "name": "Gordon Onguru",
+      "party": "UDA",
+      "seat": "MP",
+      "seat_slug": "mp-kisumu-town-east",
+      "county": "Kisumu",
+      "constituency": "Kisumu Town East",
+      "ward": null,
+      "image": "images/candidates/onguru.jpg",
+      "color": "#1e40af",
+      "slogan": "Kisumu Inaboresha",
+      "coalition": null,
+      "manifesto": "Youth employment, agriculture, and infrastructure.",
+      "track_record": "Businessman, Community Leader",
+      "votes": 1900,
+      "scorecard": {
+        "pros": [
+          { "category": "Youth", "desc": "Youth employment and agricultural initiatives", "source": "Media", "verified": true },
+          { "category": "Infrastructure", "desc": "Infrastructure development projects", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "Limited political experience", "source": "Bio", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "mp-lkp-001",
+      "name": "Mwangi Kiunjuri",
+      "party": "DAP-Kenya",
+      "seat": "MP",
+      "seat_slug": "mp-laikipia-east",
+      "county": "Laikipia",
+      "constituency": "Laikipia East",
+      "ward": null,
+      "image": "images/candidates/kiunjuri_mp.jpg",
+      "color": "#4f46e5",
+      "slogan": "Laikipia Tunaweza",
+      "coalition": null,
+      "manifesto": "Devolution, agriculture, and economic empowerment.",
+      "track_record": "Former CS Agriculture, Former MP Laikipia East (incumbent seat holder)",
+      "votes": 2400,
+      "scorecard": {
+        "pros": [
+          { "category": "Agriculture", "desc": "Agricultural development and food security initiatives", "source": "Media", "verified": true },
+          { "category": "Devolution", "desc": "Devolution and county government advocacy", "source": "COG", "verified": true }
+        ],
+        "cons": [
+          { "category": "Execution", "desc": "Some policies lacked proper implementation", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "mp-lkp-east-001",
+      "name": "Charles Iranji",
+      "party": "DCP",
+      "seat": "MP",
+      "seat_slug": "mp-laikipia-east",
+      "county": "Laikipia",
+      "constituency": "Laikipia East",
+      "ward": null,
+      "image": null,
+      "color": "#f59e0b",
+      "slogan": null,
+      "coalition": null,
+      "manifesto": null,
+      "track_record": null,
+      "votes": 0,
+      "scorecard": null,
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "mp-lkp-east-002",
+      "name": "Douglas Kiguru",
+      "party": "Independent",
+      "seat": "MP",
+      "seat_slug": "mp-laikipia-east",
+      "county": "Laikipia",
+      "constituency": "Laikipia East",
+      "ward": null,
+      "image": null,
+      "color": "#2563eb",
+      "slogan": null,
+      "coalition": null,
+      "manifesto": null,
+      "track_record": null,
+      "votes": 0,
+      "scorecard": null,
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "mp-lkp-east-003",
+      "name": "Douglas Mwangi (Daggie)",
+      "party": "Independent",
+      "seat": "MP",
+      "seat_slug": "mp-laikipia-east",
+      "county": "Laikipia",
+      "constituency": "Laikipia East",
+      "ward": null,
+      "image": null,
+      "color": "#16a34a",
+      "slogan": null,
+      "coalition": null,
+      "manifesto": null,
+      "track_record": null,
+      "votes": 0,
+      "scorecard": null,
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "mp-lkp-east-004",
+      "name": "Lucy Wanjiru",
+      "party": "Independent",
+      "seat": "MP",
+      "seat_slug": "mp-laikipia-east",
+      "county": "Laikipia",
+      "constituency": "Laikipia East",
+      "ward": null,
+      "image": null,
+      "color": "#ec4899",
+      "slogan": null,
+      "coalition": null,
+      "manifesto": null,
+      "track_record": null,
+      "votes": 0,
+      "scorecard": null,
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "mp-lkp-east-005",
+      "name": "Mwangi Wangai",
+      "party": "Independent",
+      "seat": "MP",
+      "seat_slug": "mp-laikipia-east",
+      "county": "Laikipia",
+      "constituency": "Laikipia East",
+      "ward": null,
+      "image": null,
+      "color": "#8b5cf6",
+      "slogan": null,
+      "coalition": null,
+      "manifesto": null,
+      "track_record": null,
+      "votes": 0,
+      "scorecard": null,
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "mp-lkp-east-006",
+      "name": "Patrick Waigwa Bilha",
+      "party": "Independent",
+      "seat": "MP",
+      "seat_slug": "mp-laikipia-east",
+      "county": "Laikipia",
+      "constituency": "Laikipia East",
+      "ward": null,
+      "image": null,
+      "color": "#dc2626",
+      "slogan": null,
+      "coalition": null,
+      "manifesto": null,
+      "track_record": null,
+      "votes": 0,
+      "scorecard": null,
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "mp-lkp-002",
+      "name": "Cate Waruguru",
+      "party": "UDA",
+      "seat": "MP",
+      "seat_slug": "mp-laikipia-north",
+      "county": "Laikipia",
+      "constituency": "Laikipia North",
+      "ward": null,
+      "image": "images/candidates/waruguru_mp.jpg",
+      "color": "#ec4899",
+      "slogan": "Laikipia Rising",
+      "coalition": null,
+      "manifesto": "Women empowerment, education, and healthcare access.",
+      "track_record": "Former MP Laikipia North, Women's Rights Advocate",
+      "votes": 1800,
+      "scorecard": {
+        "pros": [
+          { "category": "Women", "desc": "Women empowerment and education initiatives", "source": "Media", "verified": true },
+          { "category": "Healthcare", "desc": "Healthcare access and support programs", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Execution", "desc": "Limited infrastructure development in the constituency", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B-"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "speculative",
+      "verified": false
+    },
+    {
+      "id": "mp-nyr-001",
+      "name": "Nderitu Gachagua",
+      "party": "UDA",
+      "seat": "MP",
+      "seat_slug": "mp-nyeri-town",
+      "county": "Nyeri",
+      "constituency": "Nyeri Town",
+      "ward": null,
+      "image": "images/candidates/gachagua_n.jpg",
+      "color": "#1e40af",
+      "slogan": "Nyeri Town Mbele",
+      "coalition": null,
+      "manifesto": "Infrastructure development, education, and economic growth.",
+      "track_record": "MP Nyeri Town, Businessman",
+      "votes": 2600,
+      "scorecard": {
+        "pros": [
+          { "category": "Infrastructure", "desc": "Infrastructure development and economic growth initiatives", "source": "Parliament", "verified": true },
+          { "category": "Education", "desc": "Education and training programs", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Service", "desc": "Service delivery challenges in some areas", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "B"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "mp-nyr-002",
+      "name": "Rigathi Gachagua",
+      "party": "DCP",
+      "seat": "MP",
+      "seat_slug": "mp-mathira",
+      "county": "Nyeri",
+      "constituency": "Mathira",
+      "ward": null,
+      "image": "images/candidates/gachagua_r_mp.jpg",
+      "color": "#f59e0b",
+      "slogan": "Mathira Inaboresha",
+      "coalition": null,
+      "manifesto": "Constitutional reforms, economic revival, and youth empowerment.",
+      "track_record": "Former Deputy President (2022-2026), Former MP Mathira",
+      "votes": 2900,
+      "scorecard": {
+        "pros": [
+          { "category": "Constitutional", "desc": "Constitutional reforms and economic revival advocacy", "source": "Media", "verified": true },
+          { "category": "Youth", "desc": "Youth empowerment and mentorship programs", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Corruption", "desc": "Alleged corruption scandals during tenure as DP", "source": "EACC", "verified": false },
+          { "category": "Divisive", "desc": "Known for ethnically charged political rhetoric", "source": "NCIC", "verified": true }
+        ],
+        "scandals": [
+          { "title": "Wealth Scandal", "desc": "Alleged unexplained wealth during tenure", "status": "investigating" }
+        ],
+        "overall_rating": "D+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "speculative",
+      "verified": false
+    },
+    {
+      "id": "mca-kbr-001",
+      "name": "David Ochieng",
+      "party": "ODM",
+      "seat": "MCA",
+      "seat_slug": "mca-kibera",
+      "county": "Nairobi",
+      "constituency": "Kibra",
+      "ward": "Kibera",
+      "image": "images/candidates/ochieng.jpg",
+      "color": "#dc2626",
+      "slogan": "Kibera Mbele",
+      "coalition": null,
+      "manifesto": "Ward infrastructure, youth programs, and social services.",
+      "track_record": "Incumbent MCA Kibera Ward, Community Leader",
+      "votes": 1800,
+      "scorecard": {
+        "pros": [
+          { "category": "Community", "desc": "Strong community engagement and outreach", "source": "Media", "verified": true },
+          { "category": "Youth", "desc": "Youth mentorship programs", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Infrastructure", "desc": "Limited ward infrastructure development", "source": "Media", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C+"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    },
+    {
+      "id": "mca-kbr-002",
+      "name": "Sarah Akinyi",
+      "party": "UDA",
+      "seat": "MCA",
+      "seat_slug": "mca-kibera",
+      "county": "Nairobi",
+      "constituency": "Kibra",
+      "ward": "Kibera",
+      "image": "images/candidates/akinyi.jpg",
+      "color": "#1e40af",
+      "slogan": "Kibera Rising",
+      "coalition": null,
+      "manifesto": "Women and youth empowerment, education, and healthcare.",
+      "track_record": "Community Organizer, Women's Rights Advocate",
+      "votes": 1200,
+      "scorecard": {
+        "pros": [
+          { "category": "Women", "desc": "Women and youth empowerment initiatives", "source": "Media", "verified": true },
+          { "category": "Education", "desc": "Education and mentorship programs", "source": "Media", "verified": true }
+        ],
+        "cons": [
+          { "category": "Experience", "desc": "Limited political experience", "source": "Bio", "verified": true }
+        ],
+        "scandals": [],
+        "overall_rating": "C"
+      },
+      "source": "provisional-aspirant",
+      "candidate_status": "announced",
+      "verified": false
+    }
+  ]
+}

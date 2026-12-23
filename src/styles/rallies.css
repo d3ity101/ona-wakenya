@@ -1,0 +1,131 @@
+/* ============================================================
+   RALLIES
+   Ported from rallies.html inline styles
+   ============================================================ */
+
+.rallies-hero {
+  background: linear-gradient(135deg, #dc2626, #b91c1c);
+  padding: 3rem 2rem;
+  border-radius: 20px;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: white;
+}
+.rallies-hero h1 { font-size: 2.8rem; font-weight: 900; }
+.rallies-hero p { font-size: 1.1rem; opacity: 0.92; }
+
+.calendar-nav {
+  display: flex; gap: 1rem; margin-bottom: 2rem;
+  justify-content: center; flex-wrap: wrap;
+}
+.calendar-nav button {
+  padding: 0.75rem 2rem;
+  border: 2px solid var(--primary);
+  background: transparent;
+  color: var(--text-color);
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.calendar-nav button:hover { background: var(--primary); color: white; }
+.calendar-nav button.active { background: var(--primary); color: white; }
+
+.rally-card {
+  background: var(--glass-bg-strong);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--glass-shadow);
+  transition: all 0.3s ease;
+  border-left: 5px solid var(--live-red);
+}
+.rally-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px var(--shadow-color);
+}
+.rally-card.upcoming  { border-left-color: var(--primary); }
+.rally-card.ongoing   { border-left-color: var(--live-red); animation: pulseBorder 2s infinite; }
+.rally-card.completed { border-left-color: var(--success); opacity: 0.7; }
+
+@keyframes pulseBorder {
+  0%, 100% { border-left-color: var(--live-red); }
+  50%      { border-left-color: #fca5a5; }
+}
+
+.rally-header {
+  display: flex; justify-content: space-between;
+  align-items: center; flex-wrap: wrap; gap: 0.5rem;
+}
+.rally-header h2 { font-size: 1.5rem; color: var(--primary); }
+.rally-status {
+  padding: 0.35rem 1rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.rally-status.upcoming  { background: var(--primary); color: white; }
+.rally-status.ongoing   { background: var(--live-red); color: white; animation: pulse 2s infinite; }
+.rally-status.completed { background: var(--success); color: white; }
+
+.rally-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+.rally-detail {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+}
+.rally-candidates { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.candidate-tag {
+  background: var(--background);
+  padding: 0.2rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+}
+.rally-rsvp {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--background);
+  flex-wrap: wrap;
+}
+.rsvp-btn {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 0.5rem 1.8rem;
+  border-radius: 50px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.rsvp-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(37, 99, 235, 0.4);
+}
+.rsvp-btn.rsvped { background: var(--success); }
+
+@media (max-width: 768px) {
+  .rallies-hero h1 { font-size: 2rem; }
+  .rally-details { grid-template-columns: 1fr; }
+  .calendar-nav button { padding: 0.5rem 1rem; font-size: 0.8rem; }
+}

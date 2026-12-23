@@ -1,0 +1,272 @@
+/* ============================================================
+   ADMIN + MODERATOR DASHBOARDS
+   Ported from admin.html + moderator.html inline styles
+   ============================================================ */
+
+/* Override the app shell's main-content margin when on admin/mod pages
+   — these dashboards have their own sidebar layout */
+body.admin-layout .app-main { margin-left: 0; padding-left: 240px; }
+
+/* ---------- Admin hero ---------- */
+.admin-hero {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  padding: 2rem;
+  border-radius: 20px;
+  color: white;
+  margin-bottom: 2rem;
+}
+.admin-hero h1 { font-size: 2.5rem; font-weight: 900; }
+.admin-hero p { opacity: 0.85; }
+
+.mod-hero {
+  background: linear-gradient(135deg, #7c3aed, #6d28d9);
+  padding: 2rem;
+  border-radius: 20px;
+  color: white;
+  margin-bottom: 2rem;
+}
+.mod-hero h1 { font-size: 2.5rem; font-weight: 900; }
+.mod-hero p { opacity: 0.9; }
+
+/* ---------- Stat tiles ---------- */
+.admin-stats, .mod-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+.admin-stat, .mod-stat {
+  background: var(--glass-bg-strong);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  border: 1px solid var(--glass-border);
+  padding: 1.5rem;
+  border-radius: 16px;
+  box-shadow: var(--glass-shadow);
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.admin-stat:hover, .mod-stat:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 44px rgba(0, 0, 0, 0.28);
+}
+.admin-stat h3, .mod-stat h3 { font-size: 2.5rem; color: var(--primary); }
+.admin-stat p, .mod-stat p { opacity: 0.7; font-size: 0.9rem; }
+
+/* ---------- Cards ---------- */
+.admin-card, .mod-card {
+  background: var(--glass-bg-strong);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  border: 1px solid var(--glass-border);
+  padding: 1.5rem;
+  border-radius: 16px;
+  box-shadow: var(--glass-shadow);
+  margin-bottom: 1.5rem;
+}
+.admin-card .card-header,
+.mod-card .card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid var(--background);
+  padding-bottom: 0.5rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.admin-card .card-header h3,
+.mod-card .card-header h3 {
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* ---------- Table ---------- */
+.table-container { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+th {
+  text-align: left;
+  padding: 0.75rem 0.5rem;
+  background: rgba(0, 0, 0, 0.06);
+  font-weight: 700;
+}
+body.dark-mode th { background: rgba(255, 255, 255, 0.06); }
+td {
+  padding: 0.75rem 0.5rem;
+  border-bottom: 1px solid var(--background);
+  vertical-align: middle;
+}
+
+/* ---------- Badges ---------- */
+.badge {
+  padding: 0.25rem 0.8rem;
+  border-radius: 50px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  white-space: nowrap;
+}
+.badge.active   { background: var(--success); color: white; }
+.badge.pending  { background: var(--accent); color: var(--secondary); }
+.badge.flagged  { background: var(--live-red); color: white; }
+.badge.verified { background: var(--primary); color: white; }
+.badge.success  { background: var(--success); color: white; }
+.badge.rejected { background: var(--live-red); color: white; }
+
+/* ---------- Action buttons ---------- */
+.action-btn, .mod-btn {
+  padding: 0.4rem 0.9rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.78rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0 0.15rem;
+}
+.action-btn:hover, .mod-btn:hover { transform: translateY(-2px); }
+.action-btn.edit    { background: var(--primary); color: white; }
+.action-btn.delete  { background: var(--live-red); color: white; }
+.action-btn.approve { background: var(--success); color: white; }
+.action-btn.reject  { background: var(--live-red); color: white; }
+.mod-btn.verify     { background: var(--primary); color: white; }
+.mod-btn.reject     { background: var(--live-red); color: white; }
+.mod-btn.flag       { background: var(--accent); color: var(--secondary); }
+
+/* ---------- Moderator queue ---------- */
+.queue-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--background);
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.queue-item:last-child { border-bottom: none; }
+.queue-item .info { flex: 1; min-width: 150px; }
+.queue-item .info .title { font-weight: 700; }
+.queue-item .info .meta {
+  font-size: 0.8rem;
+  opacity: 0.7;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  margin-top: 0.2rem;
+}
+.queue-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+
+.priority-high   { border-left: 4px solid var(--live-red); padding-left: 0.8rem; }
+.priority-medium { border-left: 4px solid var(--accent); padding-left: 0.8rem; }
+.priority-low    { border-left: 4px solid var(--success); padding-left: 0.8rem; }
+
+/* ---------- Activity row ---------- */
+.activity-row {
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--background);
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  align-items: center;
+  gap: 0.5rem;
+}
+.activity-row:last-child { border-bottom: none; }
+.activity-row .time { opacity: 0.5; font-size: 0.8rem; }
+
+/* ---------- Candidate editor (admin) ---------- */
+.candidate-editor-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 1rem;
+}
+.candidate-editor-card {
+  background: var(--background);
+  border-radius: 12px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.candidate-editor-card .head {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+.candidate-editor-card .avatar {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+.candidate-editor-card .avatar img { width: 100%; height: 100%; object-fit: cover; }
+.candidate-editor-card .name { font-weight: 700; font-size: 0.95rem; }
+.candidate-editor-card .sub { font-size: 0.75rem; opacity: 0.65; }
+.candidate-editor-card label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  opacity: 0.7;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: -0.35rem;
+}
+.candidate-editor-card input,
+.candidate-editor-card select,
+.candidate-editor-card textarea {
+  padding: 0.5rem 0.6rem;
+  border: 1px solid var(--glass-border);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--text-color);
+  font-size: 0.85rem;
+  width: 100%;
+}
+.candidate-editor-card textarea { min-height: 60px; resize: vertical; font-family: inherit; }
+.candidate-editor-card .actions {
+  display: flex; gap: 0.4rem; margin-top: 0.3rem; flex-wrap: wrap;
+}
+
+/* ---------- Admin tabs ---------- */
+.admin-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+.admin-tabs button {
+  padding: 0.6rem 1.2rem;
+  border: 2px solid var(--glass-border);
+  background: var(--glass-bg-strong);
+  color: var(--text-color);
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.admin-tabs button:hover { transform: translateY(-2px); border-color: var(--primary); }
+.admin-tabs button.active {
+  background: var(--primary); color: white; border-color: var(--primary);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  body.admin-layout .app-main { padding-left: 0; }
+  .admin-hero h1, .mod-hero h1 { font-size: 1.8rem; }
+}
